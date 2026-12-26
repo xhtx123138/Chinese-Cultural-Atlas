@@ -60,7 +60,7 @@
 ## Repository Structure
 
 ```text
-chinese-cultural-atlas/
+Chinese-Cultural-Atlas/
 ├── README.md                  # English documentation (this file)
 ├── README.zh-CN.md            # Simplified Chinese documentation
 ├── .gitignore                 # Excludes binaries, zips, databases, secrets & raw docx
