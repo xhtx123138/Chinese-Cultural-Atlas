@@ -1,0 +1,55 @@
+[
+  {
+    "name": "兰亭",
+    "aliases": [
+      "兰亭序",
+      "兰亭集序",
+      "禊帖",
+      "临河序"
+    ],
+    "summary": "永和九年兰亭雅集及其后世书法谱系",
+    "node_count": 30,
+    "edge_count": 29,
+    "lon": 120.49,
+    "lat": 29.93,
+    "modern": "浙江绍兴"
+  },
+  {
+    "name": "黄州",
+    "aliases": [
+      "黄冈",
+      "东坡赤壁"
+    ],
+    "summary": "苏轼贬谪黄州时期的文学与书法",
+    "node_count": 23,
+    "edge_count": 23,
+    "lon": 114.87,
+    "lat": 30.45,
+    "modern": "湖北黄冈"
+  },
+  {
+    "name": "庐山",
+    "aliases": [
+      "匡庐",
+      "匡山"
+    ],
+    "summary": "庐山题咏、书院与绘画",
+    "node_count": 23,
+    "edge_count": 19,
+    "lon": 115.98,
+    "lat": 29.55,
+    "modern": "江西九江"
+  },
+  {
+    "name": "会稽",
+    "aliases": [
+      "會稽"
+    ],
+    "summary": "秦会稽刻石、北宋会稽帖、会稽郡故书杂集、赵之谦印…",
+    "node_count": 8,
+    "edge_count": 4,
+    "lon": 120.58,
+    "lat": 29.98,
+    "modern": "浙江绍兴"
+  }
+]

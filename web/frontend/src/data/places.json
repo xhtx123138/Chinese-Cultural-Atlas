@@ -1,0 +1,169 @@
+[
+  {
+    "id": "n0111",
+    "name": "黄州",
+    "modern": "湖北黄冈",
+    "lon": 114.87,
+    "lat": 30.45,
+    "dynasty": "北宋",
+    "count": 3,
+    "topic_count": 23,
+    "figures": [
+      "苏轼",
+      "黄庭坚",
+      "苏辙",
+      "张怀民"
+    ],
+    "topic": "黄州",
+    "summary": "今湖北黄冈；苏轼贬所"
+  },
+  {
+    "id": "n0112",
+    "name": "东坡雪堂",
+    "modern": "湖北黄冈",
+    "lon": 114.87,
+    "lat": 30.45,
+    "dynasty": "北宋",
+    "count": 1,
+    "topic_count": 21,
+    "figures": [],
+    "topic": "黄州",
+    "summary": "苏轼在黄州东坡所筑居所（待核）"
+  },
+  {
+    "id": "n0113",
+    "name": "承天寺",
+    "modern": "湖北黄冈",
+    "lon": 114.87,
+    "lat": 30.45,
+    "dynasty": "北宋",
+    "count": 1,
+    "topic_count": 21,
+    "figures": [],
+    "topic": "黄州",
+    "summary": "黄州寺院；《记承天寺夜游》所记夜游地（待核）"
+  },
+  {
+    "id": "n0114",
+    "name": "赤壁（黄州）",
+    "modern": "湖北黄冈",
+    "lon": 114.87,
+    "lat": 30.45,
+    "dynasty": "北宋",
+    "count": 1,
+    "topic_count": 21,
+    "figures": [],
+    "topic": "黄州",
+    "summary": "即东坡赤壁；与蒲圻（今赤壁市）三国赤壁为两说，北宋时已难确指"
+  },
+  {
+    "id": "n0221",
+    "name": "庐山",
+    "modern": "江西九江",
+    "lon": 115.98,
+    "lat": 29.55,
+    "dynasty": "不详",
+    "count": 3,
+    "topic_count": 23,
+    "figures": [
+      "慧远",
+      "陶渊明",
+      "李白",
+      "白居易",
+      "苏轼",
+      "沈周"
+    ],
+    "topic": "庐山",
+    "summary": "今江西九江市境内；历代题咏、书院、寺观密集"
+  },
+  {
+    "id": "n0222",
+    "name": "西林寺",
+    "modern": "江西九江",
+    "lon": 115.98,
+    "lat": 29.55,
+    "dynasty": "不详",
+    "count": 1,
+    "topic_count": 23,
+    "figures": [],
+    "topic": "庐山",
+    "summary": "庐山寺院；苏轼题壁处（待核）"
+  },
+  {
+    "id": "n0223",
+    "name": "香炉峰",
+    "modern": "江西九江",
+    "lon": 115.98,
+    "lat": 29.55,
+    "dynasty": "不详",
+    "count": 1,
+    "topic_count": 23,
+    "figures": [],
+    "topic": "庐山",
+    "summary": "庐山山峰；《望庐山瀑布》所写（待核）"
+  },
+  {
+    "id": "n0224",
+    "name": "白鹿洞书院",
+    "modern": "江西九江",
+    "lon": 116.0,
+    "lat": 29.53,
+    "dynasty": "不详",
+    "count": 1,
+    "topic_count": 23,
+    "figures": [],
+    "topic": "庐山",
+    "summary": "宋代四大书院之一（待核）"
+  },
+  {
+    "id": "n0028",
+    "name": "绍兴兰亭",
+    "modern": "浙江绍兴",
+    "lon": 120.49,
+    "lat": 29.93,
+    "dynasty": "不详",
+    "count": 3,
+    "topic_count": 30,
+    "figures": [
+      "王羲之",
+      "唐太宗",
+      "冯承素",
+      "欧阳询",
+      "虞世南",
+      "褚遂良"
+    ],
+    "topic": "兰亭",
+    "summary": "今绍兴兰亭；现存为后世重建的纪念地，是否东晋原址有争议。"
+  },
+  {
+    "id": "n0029",
+    "name": "昭陵",
+    "modern": "陕西礼泉",
+    "lon": 108.68,
+    "lat": 34.58,
+    "dynasty": "唐",
+    "count": 1,
+    "topic_count": 28,
+    "figures": [],
+    "topic": "兰亭",
+    "summary": "唐太宗陵；真迹是否随葬未获考古证实，保留为孤立节点。"
+  },
+  {
+    "id": "place-huiji",
+    "name": "会稽",
+    "modern": "浙江绍兴",
+    "lon": 120.58,
+    "lat": 29.98,
+    "dynasty": "",
+    "count": 8,
+    "topic_count": 8,
+    "figures": [
+      "李斯",
+      "章惇",
+      "周作人",
+      "赵之谦"
+    ],
+    "topic": "会稽",
+    "summary": "秦会稽刻石、会稽帖、会稽郡故书杂集等"
+  }
+]

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文脉采集台 · Data Studio</title>
+<script>
+  try {
+    const q = new URLSearchParams(location.search).get("theme");
+    const saved = localStorage.getItem("wm-theme");
+    const dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme = (q === "dark" || q === "light") ? q : (saved || (dark ? "dark" : "light"));
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">文</div>
+      <div class="brand-text">
+        <div class="brand-name">文脉采集台</div>
+        <div class="brand-sub">WENMAI DATA STUDIO</div>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="主导航">
+      <button class="nav-item active" data-view="crawl">
+        <svg viewBox="0 0 24 24" aria-hidden><path d="M4 5h16M4 12h10M4 19h7" stroke-width="1.8" stroke-linecap="round"/><circle cx="18" cy="12" r="3" stroke-width="1.8"/></svg>
+        <span>采集</span><span class="nav-hint">抓取</span>
+      </button>
+      <button class="nav-item" data-view="candidates">
+        <svg viewBox="0 0 24 24" aria-hidden><rect x="4" y="4" width="16" height="16" rx="3" stroke-width="1.8"/><path d="M8 9h8M8 13h8M8 17h5" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span>候选</span><span class="nav-hint">清洗</span>
+      </button>
+      <button class="nav-item" data-view="review">
+        <svg viewBox="0 0 24 24" aria-hidden><circle cx="12" cy="12" r="8" stroke-width="1.8"/><path d="m8.5 12 2.3 2.3 4.7-5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>复核</span><span class="nav-badge" id="review-count">0</span>
+      </button>
+      <button class="nav-item" data-view="export">
+        <svg viewBox="0 0 24 24" aria-hidden><path d="M12 3v11m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>导出 / 导入</span>
+      </button>
+      <button class="nav-item" data-view="settings">
+        <svg viewBox="0 0 24 24" aria-hidden><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" stroke-width="1.8"/><path d="M19 13.2v-2.4l-2-.6a7.6 7.6 0 0 0-.7-1.6l1-1.8-1.7-1.7-1.8 1a7.6 7.6 0 0 0-1.6-.7l-.6-2H9.2l-.6 2a7.6 7.6 0 0 0-1.6.7l-1.8-1L3.5 6.8l1 1.8a7.6 7.6 0 0 0-.7 1.6l-2 .6v2.4l2 .6c.2.6.4 1.1.7 1.6l-1 1.8 1.7 1.7 1.8-1c.5.3 1 .5 1.6.7l.6 2h2.4l.6-2c.6-.2 1.1-.4 1.6-.7l1.8 1 1.7-1.7-1-1.8c.3-.5.5-1 .7-1.6l2-.6Z" stroke-width="1.3"/></svg>
+        <span>设置</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="llm-card" id="llm-card">
+        <span class="status-dot" id="llm-dot"></span>
+        <div>
+          <div class="llm-title" id="llm-label">LLM 检查中</div>
+          <div class="llm-sub">设置 DEEPSEEK_API_KEY 启用</div>
+        </div>
+      </div>
+      <button class="theme-btn" id="theme-toggle" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden id="theme-icon"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span id="theme-label">深色模式</span>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn only-mobile" id="btn-menu" aria-label="打开导航">☰</button>
+      <div class="topbar-title">
+        <h1 id="page-title">采集</h1>
+        <p id="page-sub">按主题/关键词自动搜索，或指定链接抓取文字与图片。</p>
+      </div>
+      <div class="topbar-actions">
+        <span class="pill" id="chip-stats">候选 0 · 待复核 0</span>
+        <span class="pill subtle" id="chip-db">本地运行</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <!-- 采集 -->
+      <section id="view-crawl" class="view active">
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <div class="eyebrow">COLLECT</div>
+                <h2>采集新资料</h2>
+              </div>
+              <span class="tag">文字 + 图片</span>
+            </div>
+            <p class="hint">先选来源。自动搜索：只填主题/关键词；指定 URL：填条目页链接。抓不到正文时用“手动粘贴”兜底。课程演示默认低频抓取（约 1 请求/秒、带 UA）；如需严格遵守 robots.txt，启动前设 <code>CRAWLER_RESPECT_ROBOTS=1</code>。</p>
+
+            <form id="crawl-form" class="form">
+              <div class="field">
+                <label for="source">来源</label>
+                <select id="source" name="source"></select>
+                <div class="hint-box" id="source-note"></div>
+              </div>
+
+              <div class="mode-switch" role="tablist" aria-label="采集方式">
+                <button type="button" class="mode-btn active" id="mode-auto" data-mode="auto">自动搜索</button>
+                <button type="button" class="mode-btn" id="mode-url" data-mode="url">指定 URL</button>
+              </div>
+              <div class="hint" id="auto-hint">只填主题/关键词即可，程序会自动搜索并抓取前 N 条；不用手动找 URL。</div>
+
+              <div class="field">
+                <label for="topic">主题</label>
+                <input id="topic" name="topic" list="topics" placeholder="兰亭 / 黄州 / 庐山 / 会稽">
+                <datalist id="topics"><option value="兰亭"><option value="黄州"><option value="庐山"><option value="会稽"></datalist>
+              </div>
+              <div class="preset-row">
+                <span>快速主题</span>
+                <button type="button" class="preset" data-topic="兰亭" data-keyword="兰亭集序">兰亭</button>
+                <button type="button" class="preset" data-topic="黄州" data-keyword="苏轼 黄州">黄州</button>
+                <button type="button" class="preset" data-topic="庐山" data-keyword="庐山 苏轼">庐山</button>
+                <button type="button" class="preset" data-topic="会稽" data-keyword="会稽 兰亭">会稽</button>
+              </div>
+
+              <div class="field" id="url-field">
+                <label for="url">条目页 URL <span class="label-hint">一行一个，最多 10 个</span></label>
+                <textarea id="url" name="url" rows="4" placeholder="https://zh.wikisource.org/wiki/蘭亭集序"></textarea>
+              </div>
+
+              <div class="field" id="keyword-field">
+                <label for="keyword">关键词 <span class="label-hint">留空则用主题；仅支持自动搜索的来源</span></label>
+                <input id="keyword" name="keyword" placeholder="兰亭集序 / 苏轼 寒食帖">
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="limit">抓取数量</label>
+                  <input id="limit" name="limit" type="number" min="1" max="10" value="3">
+                </div>
+                <label class="check"><input id="include-images" type="checkbox" checked> 下载图片</label>
+                <label class="check"><input id="use-ai" type="checkbox"> 采集时调用 DeepSeek</label>
+              </div>
+
+              <details class="details">
+                <summary>可选：直接生成一条“主体—关系—客体”候选</summary>
+                <div class="field-row">
+                  <div class="field"><label for="subject">主体</label><input id="subject" placeholder="王羲之"></div>
+                  <div class="field">
+                    <label for="relation">关系</label>
+                    <select id="relation">
+                      <option value="">（不指定）</option>
+                      <option>创作</option><option>临摹</option><option>记载</option>
+                      <option>交游</option><option>收藏</option><option>题跋</option>
+                    </select>
+                  </div>
+                  <div class="field"><label for="object">客体</label><input id="object" placeholder="兰亭集序"></div>
+                </div>
+              </details>
+
+              <div class="actions">
+                <button type="submit" class="btn primary" id="btn-start-crawl">开始自动采集</button>
+                <button type="button" class="btn" id="btn-manual">手动粘贴</button>
+              </div>
+            </form>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <div class="eyebrow">JOB</div>
+                <h2>任务进度</h2>
+              </div>
+              <span class="tag" id="job-tag">待开始</span>
+            </div>
+            <div id="job-empty" class="empty">
+              <div class="empty-icon">⌁</div>
+              <p>还没有任务。填好主题后点“开始自动采集”。</p>
+            </div>
+            <div id="job-box" class="hidden">
+              <div class="job-head">
+                <div>
+                  <div class="job-id" id="job-id">—</div>
+                  <div class="job-meta" id="job-meta">—</div>
+                </div>
+                <span id="job-status" class="badge">—</span>
+              </div>
+              <div class="progress"><div id="job-progress" class="progress-bar"></div></div>
+              <pre id="job-log" class="log"></pre>
+            </div>
+          </article>
+        </div>
+
+        <article class="card">
+          <div class="card-head">
+            <div><div class="eyebrow">SOURCES</div><h2>来源说明</h2></div>
+            <span class="tag">11 个入口</span>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>来源</th><th>能拿什么</th><th>注意</th></tr></thead>
+              <tbody id="source-table"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <!-- 候选 -->
+      <section id="view-candidates" class="view">
+        <div class="toolbar">
+          <div>
+            <div class="eyebrow">CANDIDATES</div>
+            <h2 class="toolbar-title">候选列表</h2>
+          </div>
+          <div class="filters">
+            <select id="filter-status" aria-label="状态筛选">
+              <option value="">全部状态</option>
+              <option value="needs_human">待人工</option>
+              <option value="auto_pass">机器通过</option>
+              <option value="approved">已通过</option>
+              <option value="rejected">已驳回</option>
+            </select>
+            <input id="filter-topic" placeholder="按主题筛选" aria-label="主题筛选">
+            <button class="btn small" id="btn-refresh-cands">刷新</button>
+          </div>
+        </div>
+
+        <div class="stat-grid" id="cand-stats"></div>
+
+        <div class="batch-bar hidden" id="batch-bar">
+          <span class="batch-count" id="batch-count">已选 0 条</span>
+          <input id="batch-reviewer" placeholder="复核人（真名）" aria-label="批量复核人">
+          <input id="batch-note" placeholder="备注 / 驳回原因" aria-label="批量备注">
+          <button class="btn small primary" id="batch-approve">批量通过</button>
+          <button class="btn small danger" id="batch-reject">批量驳回</button>
+          <button class="btn small" id="batch-clear">取消选择</button>
+        </div>
+
+        <article class="card no-padding">
+          <div class="table-wrap">
+            <table class="table candidates">
+              <thead>
+                <tr>
+                  <th class="check-col"><input id="select-all" type="checkbox" aria-label="全选"></th>
+                  <th><button type="button" class="sort" data-key="id">ID <span></span></button></th>
+                  <th><button type="button" class="sort" data-key="type">类型 <span></span></button></th>
+                  <th><button type="button" class="sort" data-key="name">名称 / 关系 <span></span></button></th>
+                  <th><button type="button" class="sort" data-key="confidence">置信度 <span></span></button></th>
+                  <th><button type="button" class="sort" data-key="status">状态 <span></span></button></th>
+                  <th><button type="button" class="sort" data-key="source">来源 <span></span></button></th>
+                  <th>引文</th><th></th>
+                </tr>
+              </thead>
+              <tbody id="cand-body"></tbody>
+            </table>
+          </div>
+          <div id="cand-empty" class="empty">
+            <div class="empty-icon">◇</div>
+            <p>还没有候选。先去“采集”抓一页。</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- 复核 -->
+      <section id="view-review" class="view">
+        <div class="toolbar">
+          <div>
+            <div class="eyebrow">REVIEW</div>
+            <h2 class="toolbar-title">人工复核</h2>
+          </div>
+          <div class="filters">
+            <label class="inline-label">复核人 <input id="reviewer" placeholder="你的真名"></label>
+            <button class="btn small" id="btn-refresh-review">刷新</button>
+            <button class="btn small" id="btn-ai-batch">AI 批量辅助（5 条）</button>
+          </div>
+        </div>
+        <div class="notice" id="review-notice">
+          机器通过阈值以“设置”页为准；低于阈值的必须人工。人工点“通过”才会把数据状态写成“已核对”，机器不会替你签字。
+        </div>
+        <div id="review-list" class="review-list"></div>
+        <div id="review-empty" class="empty">
+          <div class="empty-icon">✓</div>
+          <p>没有待人工复核的候选。</p>
+        </div>
+      </section>
+
+      <!-- 导出 / 导入 -->
+      <section id="view-export" class="view">
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head">
+              <div><div class="eyebrow">EXPORT</div><h2>打包导出</h2></div>
+              <span class="tag">zip</span>
+            </div>
+            <p class="hint">只导出“已通过”和“机器通过”的候选；包内有 manifest / data.json / review.json / media/。</p>
+            <div class="field-row">
+              <div class="field"><label for="export-topic">主题筛选（可空）</label><input id="export-topic" placeholder="兰亭"></div>
+              <button class="btn primary" id="btn-export">生成数据包</button>
+            </div>
+            <div id="export-result" class="result hidden"></div>
+            <h3 class="subhead">历史导出</h3>
+            <div class="table-wrap">
+              <table class="table"><thead><tr><th>时间</th><th>文件</th><th>数量</th><th></th></tr></thead><tbody id="export-body"></tbody></table>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <div><div class="eyebrow">IMPORT</div><h2>自动导入网站</h2></div>
+              <span class="tag">POST /api/import/package</span>
+            </div>
+            <p class="hint">网站后端需实现 <code>POST /api/import/package</code>，接收 zip + <code>X-Import-Token</code>。</p>
+            <div class="field"><label for="import-base">网站地址</label><input id="import-base" value="http://127.0.0.1:5000" placeholder="http://127.0.0.1:5000"></div>
+            <div class="field"><label for="import-token">导入口令</label><input id="import-token" type="password" placeholder="IMPORT_TOKEN"></div>
+            <div class="field"><label for="import-zip">要导入的包</label><select id="import-zip"></select></div>
+            <div class="actions"><button class="btn primary" id="btn-import">导入到网站</button></div>
+            <pre id="import-result" class="log"></pre>
+          </article>
+        </div>
+      </section>
+
+      <!-- 设置 -->
+      <section id="view-settings" class="view">
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head"><div><div class="eyebrow">RUNTIME</div><h2>运行状态</h2></div></div>
+            <div class="table-wrap">
+              <table class="table"><tbody id="settings-body"></tbody></table>
+            </div>
+            <div class="actions">
+              <button class="btn small" id="btn-diagnose">生成诊断信息</button>
+            </div>
+            <pre id="diag-result" class="log hidden"></pre>
+          </article>
+
+          <article class="card">
+            <div class="card-head"><div><div class="eyebrow">DEEPSEEK</div><h2>AI 设置</h2></div><span class="tag" id="llm-tag">默认关闭</span></div>
+            <p class="hint">API key 只保存在本机 <code>settings.json</code>，不会回传给前端；没有 key 时采集/复核照常工作，只是没有 AI 建议。</p>
+            <div class="field">
+              <label for="set-api-key">DeepSeek API key</label>
+              <input id="set-api-key" type="password" autocomplete="off" placeholder="sk-...（留空表示不修改）">
+              <div class="hint" id="set-key-hint">未保存 key</div>
+            </div>
+            <div class="field-row">
+              <label class="check"><input id="set-llm-enabled" type="checkbox"> 启用 DeepSeek</label>
+              <div class="field"><label for="set-model">模型</label><input id="set-model" value="deepseek-chat"></div>
+              <div class="field"><label for="set-daily-limit">每日上限</label><input id="set-daily-limit" type="number" min="1" max="1000" value="50"></div>
+            </div>
+            <div class="actions">
+              <button class="btn primary" id="btn-save-settings">保存 AI 设置</button>
+              <button class="btn" id="btn-test-llm">测试 AI</button>
+              <button class="btn" id="btn-clear-key">清除 key</button>
+            </div>
+            <pre id="settings-test" class="log hidden"></pre>
+            <div class="notice">AI 只给建议；最终“已核对”仍由人点“通过”并签字。</div>
+          </article>
+        </div>
+
+        <article class="card">
+          <div class="card-head"><div><div class="eyebrow">COLLECT SETTINGS</div><h2>采集与网络</h2></div><span class="tag">保存后立即生效</span></div>
+          <div class="grid-fields">
+            <div class="field"><label for="set-default-source">默认来源</label><select id="set-default-source"></select></div>
+            <div class="field"><label for="set-default-limit">默认抓取数量</label><input id="set-default-limit" type="number" min="1" max="20" value="3"></div>
+            <label class="check"><input id="set-auto-images" type="checkbox" checked> 默认下载图片</label>
+            <label class="check"><input id="set-robots" type="checkbox"> 严格遵守 robots.txt（更慢，可能抓不到）</label>
+            <div class="field"><label for="set-rate">抓取间隔（秒）</label><input id="set-rate" type="number" min="0.2" max="10" step="0.1" value="1.0"></div>
+            <div class="field"><label for="set-auto-pass">机器通过阈值</label><input id="set-auto-pass" type="number" min="0" max="1" step="0.01" value="0.60"></div>
+            <div class="field"><label for="set-high">高置信阈值</label><input id="set-high" type="number" min="0" max="1" step="0.01" value="0.85"></div>
+            <div class="field"><label for="set-proxy">代理（可空）</label><input id="set-proxy" placeholder="http://127.0.0.1:7890"></div>
+            <div class="field"><label for="set-port">端口（重启生效）</label><input id="set-port" type="number" min="5000" max="65535" value="5100"></div>
+            <label class="check"><input id="set-open-browser" type="checkbox" checked> 启动时自动开浏览器</label>
+          </div>
+          <div class="actions">
+            <button class="btn primary" id="btn-save-settings-2">保存采集设置</button>
+            <button class="btn" id="btn-test-network">测试网络</button>
+          </div>
+          <div id="settings-msg" class="hint"></div>
+          <pre id="network-result" class="log hidden"></pre>
+        </article>
+      </section>
+    </div>
+  </main>
+</div>
+
+<!-- 候选编辑抽屉 -->
+<div id="drawer" class="drawer hidden">
+  <div class="drawer-mask" id="drawer-mask"></div>
+  <aside class="drawer-panel" role="dialog" aria-modal="true" aria-label="候选复核">
+    <div class="drawer-head">
+      <div>
+        <div class="eyebrow">CANDIDATE</div>
+        <h2 id="drawer-title">—</h2>
+      </div>
+      <button class="icon-btn" id="drawer-close" aria-label="关闭">×</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+</div>
+
+<!-- 手动粘贴 -->
+<div id="manual-modal" class="modal hidden">
+  <div class="modal-mask" id="manual-mask"></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-label="手动粘贴">
+    <div class="modal-head">
+      <div><div class="eyebrow">MANUAL</div><h2>手动粘贴 / 兜底录入</h2></div>
+      <button class="icon-btn" id="btn-manual-cancel" aria-label="关闭">×</button>
+    </div>
+    <p class="hint">抓不到正文、被反爬、需要登录时用这里。粘贴原文即可走同一套清洗、置信度、复核、导出。</p>
+    <div class="field"><label for="m-title">标题</label><input id="m-title" placeholder="兰亭集序"></div>
+    <div class="field-row">
+      <div class="field"><label for="m-topic">主题</label><input id="m-topic" placeholder="兰亭"></div>
+      <div class="field"><label for="m-author">作者</label><input id="m-author" placeholder="王羲之"></div>
+      <div class="field"><label for="m-dynasty">朝代</label><input id="m-dynasty" placeholder="东晋"></div>
+    </div>
+    <div class="field"><label for="m-url">来源 URL</label><input id="m-url" placeholder="https://..."></div>
+    <div class="field"><label for="m-text">正文</label><textarea id="m-text" rows="9" placeholder="粘贴原文……"></textarea></div>
+    <div class="actions">
+      <button class="btn primary" id="btn-manual-save">保存并生成候选</button>
+      <button class="btn" id="btn-manual-close">取消</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
+

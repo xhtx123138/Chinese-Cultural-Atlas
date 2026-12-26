@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+crawler.db
+crawler.db-wal
+crawler.db-shm
+media/
+exports/
+out/
+.env
+settings.json
+startup-log.txt

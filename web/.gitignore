@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Crawler runtime
+crawler/crawler.db
+crawler/crawler.db-wal
+crawler/crawler.db-shm
+crawler/media/
+crawler/exports/
+crawler/out/
+
+# Backend runtime
+backend/media/
+backend/logs/
+backend/*.db
+backend/*.db-wal
+backend/*.db-shm
+data/media/
+data/corrections.json
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+data/reviews.json
+
