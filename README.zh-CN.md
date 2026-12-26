@@ -60,7 +60,7 @@
 ## 目录结构
 
 ```text
-chinese-cultural-atlas/
+Chinese-Cultural-Atlas/
 ├── README.md                  # 英文说明文档
 ├── README.zh-CN.md            # 简体中文说明文档（本文件）
 ├── .gitignore                 # 忽略规则（排除 exe/zip/数据库/敏感配置/原始 docx）
