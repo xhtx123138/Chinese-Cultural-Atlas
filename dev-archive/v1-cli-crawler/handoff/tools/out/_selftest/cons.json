@@ -1,0 +1,34 @@
+{
+ "topics": [
+  {
+   "name": "T"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n00001",
+   "topic": "T",
+   "name": "苏轼",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "u1",
+   "source_title": "《甲》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": ""
+  },
+  {
+   "id": "n00002",
+   "topic": "T",
+   "name": "苏轼",
+   "type": "人物",
+   "dynasty": "南宋",
+   "source_url": "u1",
+   "source_title": "《甲》",
+   "status": "待核对",
+   "confidence": 0.65,
+   "note": ""
+  }
+ ],
+ "edges": []
+}

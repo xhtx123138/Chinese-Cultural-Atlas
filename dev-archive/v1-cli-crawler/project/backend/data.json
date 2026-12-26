@@ -1,0 +1,386 @@
+{
+  "topics": [
+    {
+      "name": "兰亭",
+      "aliases": [
+        "兰亭序",
+        "兰亭集序"
+      ],
+      "summary": "永和九年兰亭雅集及其后世书法谱系"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n0001",
+      "topic": "兰亭",
+      "name": "王羲之",
+      "type": "人物",
+      "dynasty": "东晋",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库《晋书》卷八十",
+      "status": "待核对",
+      "confidence": 0.5,
+      "note": "生卒年有 303–361、321–379 两说"
+    },
+    {
+      "id": "n0002",
+      "topic": "兰亭",
+      "name": "兰亭集序",
+      "type": "书法作品",
+      "dynasty": "东晋",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库《晋书》卷八十",
+      "status": "待核对",
+      "confidence": 0.5,
+      "note": "行书；通行说法 28 行 324 字；真迹不存"
+    },
+    {
+      "id": "n0003",
+      "topic": "兰亭",
+      "name": "兰亭雅集",
+      "type": "事件",
+      "dynasty": "东晋",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库《兰亭集序》",
+      "status": "待核对",
+      "confidence": 0.5,
+      "note": "永和九年三月三日，会稽山阴"
+    },
+    {
+      "id": "n0004",
+      "topic": "兰亭",
+      "name": "冯承素摹本（神龙本）",
+      "type": "临本",
+      "dynasty": "唐",
+      "source_url": "https://digicol.dpm.org.cn",
+      "source_title": "故宫数字文物库",
+      "status": "存疑",
+      "confidence": 0.5,
+      "note": "\"冯承素摹\"是传统归属，摹者有异说"
+    },
+    {
+      "id": "n0005",
+      "topic": "兰亭",
+      "name": "定武本",
+      "type": "临本",
+      "dynasty": "北宋",
+      "source_url": "https://g2.ltfc.net",
+      "source_title": "中华珍宝馆",
+      "status": "存疑",
+      "confidence": 0.5,
+      "note": "定武军刻石拓本；传欧阳询临摹上石，原石已佚"
+    },
+    {
+      "id": "n0006",
+      "topic": "兰亭",
+      "name": "虞世南临本",
+      "type": "临本",
+      "dynasty": "唐",
+      "source_url": "https://g2.ltfc.net",
+      "source_title": "中华珍宝馆",
+      "status": "存疑",
+      "confidence": 0.5,
+      "note": "\"虞世南临\"为传称，归属待考"
+    },
+    {
+      "id": "n0007",
+      "topic": "兰亭",
+      "name": "褚遂良临本",
+      "type": "临本",
+      "dynasty": "唐",
+      "source_url": "https://g2.ltfc.net",
+      "source_title": "中华珍宝馆",
+      "status": "存疑",
+      "confidence": 0.5,
+      "note": "\"褚遂良临\"为传称，与兰亭八柱第二柱相关"
+    },
+    {
+      "id": "n0008",
+      "topic": "兰亭",
+      "name": "兰亭八柱",
+      "type": "事件",
+      "dynasty": "清",
+      "source_url": "https://digicol.dpm.org.cn",
+      "source_title": "故宫数字文物库",
+      "status": "待核对",
+      "confidence": 0.5,
+      "note": "乾隆朝摹刻八种兰亭于石柱；整体作一个事件节点"
+    },
+    {
+      "id": "n0009",
+      "topic": "兰亭",
+      "name": "绍兴兰亭",
+      "type": "地点",
+      "dynasty": "不详",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库",
+      "status": "存疑",
+      "confidence": 0.5,
+      "note": "现存为后世重建的纪念地，是否东晋原址有争议"
+    },
+    {
+      "id": "n0010",
+      "topic": "兰亭",
+      "name": "唐太宗",
+      "type": "人物",
+      "dynasty": "唐",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库《旧唐书》",
+      "status": "待核对",
+      "confidence": 0.5,
+      "note": "曾搜求王羲之书迹"
+    },
+    {
+      "id": "n0011",
+      "topic": "兰亭",
+      "name": "昭陵",
+      "type": "地点",
+      "dynasty": "唐",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库",
+      "status": "待核对",
+      "confidence": 0.5,
+      "note": "真迹是否随葬，未获考古证实"
+    },
+    {
+      "id": "n0012",
+      "topic": "兰亭",
+      "name": "萧翼",
+      "type": "人物",
+      "dynasty": "唐",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库《兰亭记》",
+      "status": "存疑",
+      "confidence": 0.5,
+      "note": "事迹主要见于唐人记载，带传奇色彩"
+    },
+    {
+      "id": "n0013",
+      "topic": "兰亭",
+      "name": "辩才",
+      "type": "人物",
+      "dynasty": "唐",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库《兰亭记》",
+      "status": "存疑",
+      "confidence": 0.5,
+      "note": "同上；藏真迹之说待考"
+    },
+    {
+      "id": "n0014",
+      "topic": "兰亭",
+      "name": "晋书·卷八十",
+      "type": "文献",
+      "dynasty": "唐",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库",
+      "status": "待核对",
+      "confidence": 0.5,
+      "note": "王羲之传，载《兰亭集序》全文"
+    },
+    {
+      "id": "n0015",
+      "topic": "兰亭",
+      "name": "兰亭记（何延之）",
+      "type": "文献",
+      "dynasty": "唐",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库",
+      "status": "待核对",
+      "confidence": 0.5,
+      "note": "\"萧翼赚兰亭\"故事的主要来源"
+    },
+    {
+      "id": "n0016",
+      "topic": "兰亭",
+      "name": "兰亭考（桑世昌）",
+      "type": "文献",
+      "dynasty": "南宋",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "ctext / 维基文库",
+      "status": "待核对",
+      "confidence": 0.5,
+      "note": "宋代兰亭著录汇编，查版本流传用"
+    },
+    {
+      "id": "n0017",
+      "topic": "兰亭",
+      "name": "萧翼赚兰亭",
+      "type": "事件",
+      "dynasty": "唐",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库《兰亭记》",
+      "status": "存疑",
+      "confidence": 0.5,
+      "note": "故事性记载，不宜当信史"
+    },
+    {
+      "id": "n0018",
+      "topic": "兰亭",
+      "name": "赵孟頫",
+      "type": "人物",
+      "dynasty": "元",
+      "source_url": "https://zh.wikisource.org",
+      "source_title": "维基文库",
+      "status": "待核对",
+      "confidence": 0.5,
+      "note": "有\"兰亭十三跋\"，所跋为定武系统拓本"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0001",
+      "topic": "兰亭",
+      "source": "n0001",
+      "target": "n0002",
+      "relation": "创作",
+      "evidence": "撰并书，事见本传",
+      "source_url": "https://zh.wikisource.org",
+      "status": "待核对",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0002",
+      "topic": "兰亭",
+      "source": "n0014",
+      "target": "n0002",
+      "relation": "记载",
+      "evidence": "正史收录序文",
+      "source_url": "https://zh.wikisource.org",
+      "status": "待核对",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0003",
+      "topic": "兰亭",
+      "source": "n0002",
+      "target": "n0003",
+      "relation": "记载",
+      "evidence": "序文自述时间地点，可直接引首段",
+      "source_url": "https://zh.wikisource.org",
+      "status": "待核对",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0004",
+      "topic": "兰亭",
+      "source": "n0004",
+      "target": "n0002",
+      "relation": "临摹",
+      "evidence": "摹者归属有异说",
+      "source_url": "https://digicol.dpm.org.cn",
+      "status": "存疑",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0005",
+      "topic": "兰亭",
+      "source": "n0005",
+      "target": "n0002",
+      "relation": "临摹",
+      "evidence": "刻石拓本，非直接临写，关系暂归\"临摹\"",
+      "source_url": "https://g2.ltfc.net",
+      "status": "存疑",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0006",
+      "topic": "兰亭",
+      "source": "n0006",
+      "target": "n0002",
+      "relation": "临摹",
+      "evidence": "传称虞临",
+      "source_url": "https://g2.ltfc.net",
+      "status": "存疑",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0007",
+      "topic": "兰亭",
+      "source": "n0007",
+      "target": "n0002",
+      "relation": "临摹",
+      "evidence": "传称褚临",
+      "source_url": "https://g2.ltfc.net",
+      "status": "存疑",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0008",
+      "topic": "兰亭",
+      "source": "n0008",
+      "target": "n0002",
+      "relation": "临摹",
+      "evidence": "集合性事件整体连到序；每柱另立节点时再拆",
+      "source_url": "https://digicol.dpm.org.cn",
+      "status": "待核对",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0009",
+      "topic": "兰亭",
+      "source": "n0010",
+      "target": "n0002",
+      "relation": "收藏",
+      "evidence": "搜求归内府之说，真迹下落不明",
+      "source_url": "https://zh.wikisource.org",
+      "status": "存疑",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0010",
+      "topic": "兰亭",
+      "source": "n0013",
+      "target": "n0002",
+      "relation": "收藏",
+      "evidence": "藏真迹说，出自唐人记载",
+      "source_url": "https://zh.wikisource.org",
+      "status": "存疑",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0011",
+      "topic": "兰亭",
+      "source": "n0012",
+      "target": "n0013",
+      "relation": "交游",
+      "evidence": "接近辩才以取帖，故事性质",
+      "source_url": "https://zh.wikisource.org",
+      "status": "存疑",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0012",
+      "topic": "兰亭",
+      "source": "n0015",
+      "target": "n0017",
+      "relation": "记载",
+      "evidence": "该故事的主要文本来源",
+      "source_url": "https://zh.wikisource.org",
+      "status": "存疑",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0013",
+      "topic": "兰亭",
+      "source": "n0018",
+      "target": "n0005",
+      "relation": "题跋",
+      "evidence": "兰亭十三跋，所跋为定武系统\"独孤本\"",
+      "source_url": "https://zh.wikisource.org",
+      "status": "待核对",
+      "confidence": 0.5
+    },
+    {
+      "id": "e0014",
+      "topic": "兰亭",
+      "source": "n0016",
+      "target": "n0005",
+      "relation": "记载",
+      "evidence": "宋人著录定武本流传",
+      "source_url": "https://ctext.org",
+      "status": "待核对",
+      "confidence": 0.5
+    }
+  ]
+}

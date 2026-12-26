@@ -1,0 +1,13 @@
+﻿{"topic":"徽州","aliases":["新安","歙州"],"modern":"安徽省黄山市歙县",
+ "summary":"徽商、徽派建筑、新安画派",
+ "nodes":[
+  {"name":"徽州","type":"地点","dynasty":"不详","hint":"今歙县，古新安"},
+  {"name":"黄山","type":"地点","dynasty":"不详","hint":"徽州境内名山"},
+  {"name":"新安画派","type":"文献","dynasty":"明","hint":"渐江、查士标等"},
+  {"name":"渐江","type":"人物","dynasty":"明","hint":"弘仁，新安画派代表"}
+ ],
+ "edges":[
+  {"from":"新安画派","relation":"记载","to":"徽州","hint":"画派以新安山水为题材"},
+  {"from":"渐江","relation":"创作","to":"新安画派","hint":"画派代表画家"},
+  {"from":"黄山","relation":"记载","to":"徽州","hint":"徽州境内名山"}
+ ]}

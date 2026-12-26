@@ -1,0 +1,4 @@
+﻿{"targets":[
+  {"node_id":"n0004","kind":"node","url":"https://g2.ltfc.net/work/WENWU/60d968ad660f451a6a9e78f5","note":"示例：珍宝馆条目页，换成你真正要抓的"},
+  {"node_id":"n0141","kind":"node","url":"https://digicol.dpm.org.cn","note":"示例：故宫主页，通常解析不出字段"}
+]}

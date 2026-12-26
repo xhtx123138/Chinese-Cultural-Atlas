@@ -1,0 +1,1766 @@
+{
+ "topics": [
+  {
+   "name": "兰亭",
+   "aliases": [
+    "兰亭序",
+    "兰亭集序",
+    "禊帖",
+    "临河序"
+   ],
+   "summary": "永和九年兰亭雅集及其后世书法谱系"
+  },
+  {
+   "name": "黄州",
+   "aliases": [
+    "黄冈",
+    "东坡赤壁"
+   ],
+   "summary": "苏轼贬谪黄州时期的文学与书法"
+  },
+  {
+   "name": "庐山",
+   "aliases": [
+    "匡庐",
+    "匡山"
+   ],
+   "summary": "庐山题咏、书院与绘画"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n0002",
+   "topic": "兰亭",
+   "name": "兰亭集序",
+   "type": "书法作品",
+   "dynasty": "东晋",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F",
+   "source_title": "《兰亭集序》（维基文库）",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "行书；通行说法 28 行 324 字；真迹不存，今存皆摹本/刻本"
+  },
+  {
+   "id": "n0022",
+   "topic": "兰亭",
+   "name": "兰亭十三跋",
+   "type": "书法作品",
+   "dynasty": "元",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“兰亭十三跋”）",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": "赵孟頫跋定武系统“独孤本”，凡十三跋（待核）"
+  },
+  {
+   "id": "n0004",
+   "topic": "兰亭",
+   "name": "神龙本（冯承素摹本）",
+   "type": "临本",
+   "dynasty": "唐",
+   "source_url": "https://digicol.dpm.org.cn",
+   "source_title": "故宫博物院数字文物库（检索“兰亭”）",
+   "status": "存疑",
+   "confidence": 0.45,
+   "note": "纸本卷轴墨书 24.5×69.9cm；卷首有“神龙”半印；引首乾隆御题“晋唐心印”；刻入兰亭八柱列第三。摹者归属有异说"
+  },
+  {
+   "id": "n0005",
+   "topic": "兰亭",
+   "name": "定武本",
+   "type": "临本",
+   "dynasty": "北宋",
+   "source_url": "https://g2.ltfc.net",
+   "source_title": "中华珍宝馆（检索“兰亭”）",
+   "status": "存疑",
+   "confidence": 0.35,
+   "note": "定武军刻石拓本；传欧阳询临摹上石；原石已佚"
+  },
+  {
+   "id": "n0006",
+   "topic": "兰亭",
+   "name": "虞世南临本",
+   "type": "临本",
+   "dynasty": "唐",
+   "source_url": "https://g2.ltfc.net",
+   "source_title": "中华珍宝馆（检索“兰亭”）",
+   "status": "存疑",
+   "confidence": 0.3,
+   "note": "“虞世南临”为传称，归属待考"
+  },
+  {
+   "id": "n0007",
+   "topic": "兰亭",
+   "name": "褚遂良临本",
+   "type": "临本",
+   "dynasty": "唐",
+   "source_url": "https://g2.ltfc.net",
+   "source_title": "中华珍宝馆（检索“兰亭”）",
+   "status": "存疑",
+   "confidence": 0.3,
+   "note": "“褚遂良临”为传称，与兰亭八柱第二柱相关（待核）"
+  },
+  {
+   "id": "n0025",
+   "topic": "兰亭",
+   "name": "祝允明书兰亭叙",
+   "type": "临本",
+   "dynasty": "明",
+   "source_url": "https://g2.ltfc.net",
+   "source_title": "中华珍宝馆（检索“兰亭”）",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": "与文徵明补图合卷，辽宁省博物馆藏（待核）"
+  },
+  {
+   "id": "n0003",
+   "topic": "兰亭",
+   "name": "兰亭雅集",
+   "type": "事件",
+   "dynasty": "东晋",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F",
+   "source_title": "《兰亭集序》首段",
+   "status": "待核对",
+   "confidence": 0.85,
+   "note": "永和九年三月三日，会稽山阴之兰亭；与会人数待核"
+  },
+  {
+   "id": "n0008",
+   "topic": "兰亭",
+   "name": "兰亭八柱",
+   "type": "事件",
+   "dynasty": "清",
+   "source_url": "https://digicol.dpm.org.cn",
+   "source_title": "故宫博物院数字文物库（检索“兰亭”）",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": "乾隆朝摹刻八种兰亭于石柱；神龙本列第三（具体存放地待核）"
+  },
+  {
+   "id": "n0026",
+   "topic": "兰亭",
+   "name": "萧翼赚兰亭",
+   "type": "事件",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "何延之《兰亭记》（未核原文）",
+   "status": "存疑",
+   "confidence": 0.3,
+   "note": "故事性记载，不宜当信史；与刘餗《兰亭记》所记得帖经过不同"
+  },
+  {
+   "id": "n0027",
+   "topic": "兰亭",
+   "name": "兰亭记（刘餗）",
+   "type": "文献",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+   "source_title": "《兰亭记》（《全唐文》卷三七八、《隋唐嘉话》）",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "记《兰亭》梁乱后流传至太宗得帖、贞观拓赐、崩后秘于昭陵；与何延之《兰亭记》异说"
+  },
+  {
+   "id": "n0021",
+   "topic": "兰亭",
+   "name": "晋书·卷八十",
+   "type": "文献",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "《晋书》卷八十·王羲之传",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "唐修《晋书》王羲之传，收录《兰亭集序》全文（待核，待补深链接）"
+  },
+  {
+   "id": "n0023",
+   "topic": "兰亭",
+   "name": "兰亭诗",
+   "type": "文献",
+   "dynasty": "东晋",
+   "source_url": "https://sou-yun.cn/Query.aspx?type=poem1&id=489012",
+   "source_title": "王羲之《兰亭诗二首》（《戏鸿堂帖》本）",
+   "status": "待核对",
+   "confidence": 0.75,
+   "note": "与会者所作；今存王羲之二首（其一、其二）"
+  },
+  {
+   "id": "n0024",
+   "topic": "兰亭",
+   "name": "兰亭考",
+   "type": "文献",
+   "dynasty": "南宋",
+   "source_url": "https://ctext.org",
+   "source_title": "桑世昌《兰亭考》",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": "宋代兰亭著录汇编，查版本流传用（待核，待补条目链接）"
+  },
+  {
+   "id": "n0001",
+   "topic": "兰亭",
+   "name": "王羲之",
+   "type": "人物",
+   "dynasty": "东晋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "《晋书》卷八十·王羲之传",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "生卒年有 303–361、321–379 两说；《兰亭集序》撰并书。待补《晋书》卷八十深链接"
+  },
+  {
+   "id": "n0010",
+   "topic": "兰亭",
+   "name": "唐太宗",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+   "source_title": "刘餗《兰亭记》（《全唐文》卷三七八）",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "为秦王时见拓本惊喜，后得《兰亭》；崩后秘于昭陵（刘餗《兰亭记》）"
+  },
+  {
+   "id": "n0011",
+   "topic": "兰亭",
+   "name": "冯承素",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://digicol.dpm.org.cn",
+   "source_title": "故宫博物院数字文物库（检索“兰亭”）",
+   "status": "存疑",
+   "confidence": 0.4,
+   "note": "传统归属为神龙本摹者，有异说"
+  },
+  {
+   "id": "n0012",
+   "topic": "兰亭",
+   "name": "欧阳询",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+   "source_title": "刘餗《兰亭记》",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "刘餗记“欧阳询就越州求得之”；定武本传为其临石（待核）"
+  },
+  {
+   "id": "n0013",
+   "topic": "兰亭",
+   "name": "虞世南",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://g2.ltfc.net",
+   "source_title": "中华珍宝馆（检索“兰亭”）",
+   "status": "存疑",
+   "confidence": 0.35,
+   "note": "“虞世南临本”为传称，归属待考"
+  },
+  {
+   "id": "n0014",
+   "topic": "兰亭",
+   "name": "褚遂良",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+   "source_title": "刘餗《兰亭记》",
+   "status": "存疑",
+   "confidence": 0.5,
+   "note": "贞观中为中书令，奏请《兰亭》秘于昭陵；“褚临”为传称"
+  },
+  {
+   "id": "n0015",
+   "topic": "兰亭",
+   "name": "萧翼",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "何延之《兰亭记》（未核原文）",
+   "status": "存疑",
+   "confidence": 0.3,
+   "note": "“萧翼赚兰亭”事见何延之《兰亭记》，与刘餗所记“欧阳询求得”异说；本条未核原文"
+  },
+  {
+   "id": "n0016",
+   "topic": "兰亭",
+   "name": "辩才",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+   "source_title": "刘餗《兰亭记》",
+   "status": "存疑",
+   "confidence": 0.5,
+   "note": "刘餗记“乃遣问辩才师”，可推其藏帖；萧翼故事亦以其为关键人物"
+  },
+  {
+   "id": "n0017",
+   "topic": "兰亭",
+   "name": "赵孟頫",
+   "type": "人物",
+   "dynasty": "元",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“兰亭十三跋”）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "有《兰亭十三跋》，所跋为定武系统拓本（待核）"
+  },
+  {
+   "id": "n0018",
+   "topic": "兰亭",
+   "name": "乾隆",
+   "type": "人物",
+   "dynasty": "清",
+   "source_url": "https://digicol.dpm.org.cn",
+   "source_title": "故宫博物院数字文物库（检索“兰亭”）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "御题神龙本引首“晋唐心印”；命摹刻兰亭八柱（待核）"
+  },
+  {
+   "id": "n0019",
+   "topic": "兰亭",
+   "name": "祝允明",
+   "type": "人物",
+   "dynasty": "明",
+   "source_url": "https://g2.ltfc.net",
+   "source_title": "中华珍宝馆（检索“兰亭”）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "书《兰亭叙》，与文徵明补图合卷（待核）"
+  },
+  {
+   "id": "n0020",
+   "topic": "兰亭",
+   "name": "桑世昌",
+   "type": "人物",
+   "dynasty": "南宋",
+   "source_url": "https://ctext.org",
+   "source_title": "ctext（检索“兰亭考”）",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": "南宋人，《兰亭考》作者（待核，待补条目链接）"
+  },
+  {
+   "id": "n0101",
+   "topic": "黄州",
+   "name": "苏轼",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%AF%92%E9%A3%9F%E9%9B%A8%E4%BA%8C%E9%A6%96",
+   "source_title": "《寒食雨二首》（维基文库）",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "元丰三年（1080）贬黄州，元丰七年离去；在黄州作寒食诗、赤壁二赋、赤壁词"
+  },
+  {
+   "id": "n0102",
+   "topic": "黄州",
+   "name": "黄庭坚",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://digicol.dpm.org.cn",
+   "source_title": "故宫博物院数字文物库（检索“寒食帖”）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "《黄州寒食诗帖》卷后有其题跋（待核原文）"
+  },
+  {
+   "id": "n0103",
+   "topic": "黄州",
+   "name": "苏辙",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“苏辙”）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "苏轼之弟；乌台诗案后受牵连贬监筠州盐酒税（待核）"
+  },
+  {
+   "id": "n0104",
+   "topic": "黄州",
+   "name": "张怀民",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "《记承天寺夜游》（待核）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "《记承天寺夜游》中的同游者，时亦谪居黄州（待核）"
+  },
+  {
+   "id": "n0111",
+   "topic": "黄州",
+   "name": "黄州",
+   "type": "地点",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“黄州”）",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "今湖北黄冈；苏轼贬所"
+  },
+  {
+   "id": "n0112",
+   "topic": "黄州",
+   "name": "东坡雪堂",
+   "type": "地点",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "《雪堂记》（待核）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "苏轼在黄州东坡所筑居所（待核）"
+  },
+  {
+   "id": "n0113",
+   "topic": "黄州",
+   "name": "承天寺",
+   "type": "地点",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "《记承天寺夜游》",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "黄州寺院；《记承天寺夜游》所记夜游地（待核）"
+  },
+  {
+   "id": "n0114",
+   "topic": "黄州",
+   "name": "赤壁（黄州）",
+   "type": "地点",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“赤壁”）",
+   "status": "存疑",
+   "confidence": 0.4,
+   "note": "即东坡赤壁；与蒲圻（今赤壁市）三国赤壁为两说，北宋时已难确指"
+  },
+  {
+   "id": "n0121",
+   "topic": "黄州",
+   "name": "元丰五年寒食",
+   "type": "事件",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%AF%92%E9%A3%9F%E9%9B%A8%E4%BA%8C%E9%A6%96",
+   "source_title": "《寒食雨二首》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "元丰五年（1082）寒食节，苏轼作《寒食雨二首》"
+  },
+  {
+   "id": "n0122",
+   "topic": "黄州",
+   "name": "赤壁之游",
+   "type": "事件",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+   "source_title": "《前赤壁赋》《后赤壁赋》",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "元丰五年七月、十月两次夜游；所游是否即三国赤壁，地点有争议（见“赤壁（黄州）”节点）"
+  },
+  {
+   "id": "n0131",
+   "topic": "黄州",
+   "name": "寒食雨二首",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%AF%92%E9%A3%9F%E9%9B%A8%E4%BA%8C%E9%A6%96",
+   "source_title": "《寒食雨二首》（维基文库）",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "五言古诗二首；《黄州寒食诗帖》所书即此二诗"
+  },
+  {
+   "id": "n0132",
+   "topic": "黄州",
+   "name": "前赤壁赋",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+   "source_title": "《前赤壁赋》（维基文库）",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "元丰五年七月作；苏轼亲书墨迹传世"
+  },
+  {
+   "id": "n0133",
+   "topic": "黄州",
+   "name": "后赤壁赋",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“后赤壁赋”）",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "元丰五年十月作（待补原文页）"
+  },
+  {
+   "id": "n0134",
+   "topic": "黄州",
+   "name": "念奴娇·赤壁怀古",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%BF%B5%E5%A5%B4%E5%AC%8C%C2%B7%E8%B5%A4%E5%A3%81%E6%87%B7%E5%8F%A4",
+   "source_title": "《念奴娇·赤壁怀古》（维基文库）",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "豪放词代表作；作于黄州（系年有异说）"
+  },
+  {
+   "id": "n0135",
+   "topic": "黄州",
+   "name": "记承天寺夜游",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“记承天寺夜游”）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "元丰六年作（待核）；“闲人”之叹"
+  },
+  {
+   "id": "n0136",
+   "topic": "黄州",
+   "name": "定风波·莫听穿林打叶声",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“定风波”）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "元丰五年三月七日沙湖道中遇雨作（待核）"
+  },
+  {
+   "id": "n0137",
+   "topic": "黄州",
+   "name": "卜算子·黄州定慧院寓居作",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“卜算子”）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "初贬黄州寓定慧院时作（系年待核）"
+  },
+  {
+   "id": "n0138",
+   "topic": "黄州",
+   "name": "雪堂记",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“雪堂记”）",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": "记东坡雪堂之作（待核，待补原文页）"
+  },
+  {
+   "id": "n0139",
+   "topic": "黄州",
+   "name": "黄州府志",
+   "type": "文献",
+   "dynasty": "清",
+   "source_url": "https://guji.nlc.cn",
+   "source_title": "国家图书馆·中华古籍资源库（检索“黄州府志”）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "乾隆十四年（1749）王勍修、靖道谟纂，二十卷，十四册；国家图书馆藏（据课程样例转录，待核）"
+  },
+  {
+   "id": "n0141",
+   "topic": "黄州",
+   "name": "黄州寒食诗帖",
+   "type": "书法作品",
+   "dynasty": "北宋",
+   "source_url": "https://digicol.dpm.org.cn",
+   "source_title": "故宫博物院数字文物库（检索“寒食帖”）",
+   "status": "待核对",
+   "confidence": 0.85,
+   "note": "纸本手卷水墨 34.2×199.5cm；行书十七行，一百二十九字；台北故宫博物院藏；卷后有黄庭坚跋（据课程样例转录，待核）"
+  },
+  {
+   "id": "n0142",
+   "topic": "黄州",
+   "name": "前赤壁赋墨迹",
+   "type": "书法作品",
+   "dynasty": "北宋",
+   "source_url": "https://digicol.dpm.org.cn",
+   "source_title": "故宫博物院数字文物库（检索“赤壁赋”）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "苏轼亲书《前赤壁赋》卷；文徵明、董其昌有题跋（待核）"
+  },
+  {
+   "id": "n0201",
+   "topic": "庐山",
+   "name": "慧远",
+   "type": "人物",
+   "dynasty": "东晋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“慧远”）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "东晋高僧，居庐山；净土宗初祖（待核）"
+  },
+  {
+   "id": "n0202",
+   "topic": "庐山",
+   "name": "陶渊明",
+   "type": "人物",
+   "dynasty": "东晋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“陶渊明”）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "浔阳柴桑人，与庐山相邻；“虎溪三笑”为传说"
+  },
+  {
+   "id": "n0203",
+   "topic": "庐山",
+   "name": "李白",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E5%BB%AC%E5%B1%B1%E7%80%91%E5%B8%83",
+   "source_title": "《望庐山瀑布》（维基文库）",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "作《望庐山瀑布》"
+  },
+  {
+   "id": "n0204",
+   "topic": "庐山",
+   "name": "白居易",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“庐山草堂记”）",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "元和年间贬江州，建庐山草堂，作《庐山草堂记》"
+  },
+  {
+   "id": "n0205",
+   "topic": "庐山",
+   "name": "苏轼",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%A5%BF%E6%9E%97%E5%A3%81",
+   "source_title": "《题西林壁》（维基文库）",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "元丰七年（1084）游庐山，作《题西林壁》"
+  },
+  {
+   "id": "n0206",
+   "topic": "庐山",
+   "name": "沈周",
+   "type": "人物",
+   "dynasty": "明",
+   "source_url": "https://g2.ltfc.net",
+   "source_title": "中华珍宝馆（检索“庐山高图”）",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "作《庐山高图》为老师陈宽祝寿（据课程样例转录，待核）"
+  },
+  {
+   "id": "n0207",
+   "topic": "庐山",
+   "name": "陈宽",
+   "type": "人物",
+   "dynasty": "明",
+   "source_url": "https://g2.ltfc.net",
+   "source_title": "中华珍宝馆（检索“庐山高图”）",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": "字孟贤，号醒庵；沈周之师；《庐山高图》为其七十寿作（待核）"
+  },
+  {
+   "id": "n0208",
+   "topic": "庐山",
+   "name": "朱熹",
+   "type": "人物",
+   "dynasty": "南宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“白鹿洞书院揭示”）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "兴复白鹿洞书院，作《白鹿洞书院揭示》（待核）"
+  },
+  {
+   "id": "n0209",
+   "topic": "庐山",
+   "name": "包世臣",
+   "type": "人物",
+   "dynasty": "清",
+   "source_url": "https://digicol.dpm.org.cn",
+   "source_title": "故宫博物院数字文物库（检索“包世臣”）",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": "书《东坡庐山诗》轴（所书本事待核）"
+  },
+  {
+   "id": "n0210",
+   "topic": "庐山",
+   "name": "王乔之",
+   "type": "人物",
+   "dynasty": "魏晋",
+   "source_url": "https://sou-yun.cn/Query.aspx?type=poem1&id=489012",
+   "source_title": "《奉和慧远游庐山诗》（搜韵）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "作《奉和慧远游庐山诗》，为和慧远之作"
+  },
+  {
+   "id": "n0211",
+   "topic": "庐山",
+   "name": "徐湘潭",
+   "type": "人物",
+   "dynasty": "清",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“庐山纪游”）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "撰《庐山纪游》，嘉庆间刻本一卷（据课程样例转录，待核）"
+  },
+  {
+   "id": "n0221",
+   "topic": "庐山",
+   "name": "庐山",
+   "type": "地点",
+   "dynasty": "不详",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“庐山”）",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "今江西九江市境内；历代题咏、书院、寺观密集"
+  },
+  {
+   "id": "n0222",
+   "topic": "庐山",
+   "name": "西林寺",
+   "type": "地点",
+   "dynasty": "不详",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%A5%BF%E6%9E%97%E5%A3%81",
+   "source_title": "《题西林壁》",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "庐山寺院；苏轼题壁处（待核）"
+  },
+  {
+   "id": "n0223",
+   "topic": "庐山",
+   "name": "香炉峰",
+   "type": "地点",
+   "dynasty": "不详",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E5%BB%AC%E5%B1%B1%E7%80%91%E5%B8%83",
+   "source_title": "《望庐山瀑布》",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "庐山山峰；《望庐山瀑布》所写（待核）"
+  },
+  {
+   "id": "n0224",
+   "topic": "庐山",
+   "name": "白鹿洞书院",
+   "type": "地点",
+   "dynasty": "不详",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“白鹿洞书院”）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "宋代四大书院之一（待核）"
+  },
+  {
+   "id": "n0231",
+   "topic": "庐山",
+   "name": "望庐山瀑布",
+   "type": "文献",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E5%BB%AC%E5%B1%B1%E7%80%91%E5%B8%83",
+   "source_title": "《望庐山瀑布》（维基文库）",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "七言绝句"
+  },
+  {
+   "id": "n0232",
+   "topic": "庐山",
+   "name": "题西林壁",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%A5%BF%E6%9E%97%E5%A3%81",
+   "source_title": "《题西林壁》（维基文库）",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "七言绝句；“不识庐山真面目”出处"
+  },
+  {
+   "id": "n0233",
+   "topic": "庐山",
+   "name": "庐山草堂记",
+   "type": "文献",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“庐山草堂记”）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "白居易作（待补原文页）"
+  },
+  {
+   "id": "n0234",
+   "topic": "庐山",
+   "name": "庐山纪游",
+   "type": "文献",
+   "dynasty": "清",
+   "source_url": "https://guji.nlc.cn",
+   "source_title": "国家图书馆·中华古籍资源库（检索“庐山纪游”）",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "清徐湘潭撰，嘉庆间刻本一卷；国家图书馆藏（据课程样例转录，待核）"
+  },
+  {
+   "id": "n0235",
+   "topic": "庐山",
+   "name": "奉和慧远游庐山诗",
+   "type": "文献",
+   "dynasty": "魏晋",
+   "source_url": "https://sou-yun.cn/Query.aspx?type=poem1&id=489012",
+   "source_title": "《奉和慧远游庐山诗》（搜韵）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "王乔之作；和慧远游庐山诗"
+  },
+  {
+   "id": "n0236",
+   "topic": "庐山",
+   "name": "白鹿洞书院揭示",
+   "type": "文献",
+   "dynasty": "南宋",
+   "source_url": "https://zh.wikisource.org",
+   "source_title": "维基文库（检索“白鹿洞书院揭示”）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "朱熹所订学规（待补原文页）"
+  },
+  {
+   "id": "n0241",
+   "topic": "庐山",
+   "name": "庐山高图",
+   "type": "书法作品",
+   "dynasty": "明",
+   "source_url": "https://g2.ltfc.net",
+   "source_title": "中华珍宝馆（检索“庐山高图”）",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "【类型待定】本件为绘画，六类枚举无“绘画”，暂记书法作品，需契约扩类。纸本立轴浅绛，台北故宫博物院藏；沈周为陈宽七十寿作（据课程样例转录，待核）"
+  },
+  {
+   "id": "n0242",
+   "topic": "庐山",
+   "name": "包世臣草书东坡庐山诗轴",
+   "type": "书法作品",
+   "dynasty": "清",
+   "source_url": "https://digicol.dpm.org.cn",
+   "source_title": "故宫博物院数字文物库（检索“包世臣”）",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": "草书轴；所书苏诗篇目待考，尺寸、释文待补（内容不确定见其边）"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0001",
+   "topic": "兰亭",
+   "source": "n0001",
+   "target": "n0002",
+   "relation": "创作",
+   "evidence": "王羲之撰并书《兰亭集序》，事见《晋书》卷八十本传（待核原文）",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.8
+  },
+  {
+   "id": "e0002",
+   "topic": "兰亭",
+   "source": "n0001",
+   "target": "n0023",
+   "relation": "创作",
+   "evidence": "王羲之与兰亭之会，作《兰亭诗》二首",
+   "source_url": "https://sou-yun.cn/Query.aspx?type=poem1&id=489012",
+   "status": "待核对",
+   "confidence": 0.75,
+   "evidence_list": [
+    {
+     "quote": "悠悠大象運，輪轉無停際。陶化非吾因，去來非吾制。",
+     "source_title": "王羲之《兰亭诗二首》其二",
+     "source_url": "https://sou-yun.cn/Query.aspx?type=poem1&id=489012",
+     "locator": "其二",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0003",
+   "topic": "兰亭",
+   "source": "n0002",
+   "target": "n0003",
+   "relation": "记载",
+   "evidence": "序文自述雅集时间、地点与修禊之事",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "永和九年，嵗在癸丑，暮春之初，會于會稽山隂之蘭亭，脩禊事也。",
+     "source_title": "《兰亭集序》",
+     "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F",
+     "locator": "首段",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0004",
+   "topic": "兰亭",
+   "source": "n0021",
+   "target": "n0002",
+   "relation": "记载",
+   "evidence": "正史王羲之传收录《兰亭集序》全文（待核原文）",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e0005",
+   "topic": "兰亭",
+   "source": "n0021",
+   "target": "n0001",
+   "relation": "记载",
+   "evidence": "《晋书》卷八十为王羲之立传（待核原文）",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e0006",
+   "topic": "兰亭",
+   "source": "n0027",
+   "target": "n0002",
+   "relation": "记载",
+   "evidence": "刘餗《兰亭记》记《兰亭》梁乱后流传经过",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+   "status": "待核对",
+   "confidence": 0.85,
+   "evidence_list": [
+    {
+     "quote": "梁亂出外；陳天嘉中，為僧所得；至大建中，獻於宣帝。",
+     "source_title": "刘餗《兰亭记》",
+     "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+     "locator": "首段",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0007",
+   "topic": "兰亭",
+   "source": "n0027",
+   "target": "n0010",
+   "relation": "记载",
+   "evidence": "同记详载唐太宗求《兰亭》及得帖经过",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+   "status": "待核对",
+   "confidence": 0.85,
+   "evidence_list": [
+    {
+     "quote": "太宗為秦王日，見拓本驚喜，乃貴價市大王書《蘭亭》，終不至也。",
+     "source_title": "刘餗《兰亭记》",
+     "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+     "locator": "「太宗為秦王日」段",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0008",
+   "topic": "兰亭",
+   "source": "n0024",
+   "target": "n0005",
+   "relation": "记载",
+   "evidence": "宋人著录定武本流传（待核原文）",
+   "source_url": "https://ctext.org",
+   "status": "待核对",
+   "confidence": 0.5
+  },
+  {
+   "id": "e0009",
+   "topic": "兰亭",
+   "source": "n0004",
+   "target": "n0002",
+   "relation": "临摹",
+   "evidence": "传为冯承素摹；卷首钤“神龙”半印，世称神龙本",
+   "source_url": "https://digicol.dpm.org.cn",
+   "status": "存疑",
+   "confidence": 0.45
+  },
+  {
+   "id": "e0010",
+   "topic": "兰亭",
+   "source": "n0005",
+   "target": "n0002",
+   "relation": "临摹",
+   "evidence": "定武本系刻石拓本，非直接临写，关系暂归“临摹”",
+   "source_url": "https://g2.ltfc.net",
+   "status": "存疑",
+   "confidence": 0.35
+  },
+  {
+   "id": "e0011",
+   "topic": "兰亭",
+   "source": "n0006",
+   "target": "n0002",
+   "relation": "临摹",
+   "evidence": "传称虞世南临本",
+   "source_url": "https://g2.ltfc.net",
+   "status": "存疑",
+   "confidence": 0.3
+  },
+  {
+   "id": "e0012",
+   "topic": "兰亭",
+   "source": "n0007",
+   "target": "n0002",
+   "relation": "临摹",
+   "evidence": "传称褚遂良临本",
+   "source_url": "https://g2.ltfc.net",
+   "status": "存疑",
+   "confidence": 0.3
+  },
+  {
+   "id": "e0013",
+   "topic": "兰亭",
+   "source": "n0008",
+   "target": "n0002",
+   "relation": "临摹",
+   "evidence": "乾隆朝摹刻八种兰亭于石柱，神龙本列第三",
+   "source_url": "https://digicol.dpm.org.cn",
+   "status": "待核对",
+   "confidence": 0.5
+  },
+  {
+   "id": "e0014",
+   "topic": "兰亭",
+   "source": "n0025",
+   "target": "n0002",
+   "relation": "临摹",
+   "evidence": "祝允明书《兰亭叙》，与文徵明补图合卷",
+   "source_url": "https://g2.ltfc.net",
+   "status": "待核对",
+   "confidence": 0.5
+  },
+  {
+   "id": "e0015",
+   "topic": "兰亭",
+   "source": "n0011",
+   "target": "n0004",
+   "relation": "创作",
+   "evidence": "传统归属：冯承素奉敕摹《兰亭》（有异说）",
+   "source_url": "https://digicol.dpm.org.cn",
+   "status": "存疑",
+   "confidence": 0.4
+  },
+  {
+   "id": "e0016",
+   "topic": "兰亭",
+   "source": "n0012",
+   "target": "n0005",
+   "relation": "创作",
+   "evidence": "传欧阳询临摹上石，为定武本所自（待核）",
+   "source_url": "https://g2.ltfc.net",
+   "status": "存疑",
+   "confidence": 0.35
+  },
+  {
+   "id": "e0017",
+   "topic": "兰亭",
+   "source": "n0013",
+   "target": "n0006",
+   "relation": "创作",
+   "evidence": "传称虞世南临（归属待考）",
+   "source_url": "https://g2.ltfc.net",
+   "status": "存疑",
+   "confidence": 0.3
+  },
+  {
+   "id": "e0018",
+   "topic": "兰亭",
+   "source": "n0014",
+   "target": "n0007",
+   "relation": "创作",
+   "evidence": "传称褚遂良临（归属待考）",
+   "source_url": "https://g2.ltfc.net",
+   "status": "存疑",
+   "confidence": 0.3
+  },
+  {
+   "id": "e0019",
+   "topic": "兰亭",
+   "source": "n0019",
+   "target": "n0025",
+   "relation": "创作",
+   "evidence": "祝允明书《兰亭叙》",
+   "source_url": "https://g2.ltfc.net",
+   "status": "待核对",
+   "confidence": 0.55
+  },
+  {
+   "id": "e0020",
+   "topic": "兰亭",
+   "source": "n0017",
+   "target": "n0022",
+   "relation": "创作",
+   "evidence": "赵孟頫跋定武系统拓本，成《兰亭十三跋》",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.5
+  },
+  {
+   "id": "e0021",
+   "topic": "兰亭",
+   "source": "n0020",
+   "target": "n0024",
+   "relation": "创作",
+   "evidence": "桑世昌撰《兰亭考》",
+   "source_url": "https://ctext.org",
+   "status": "待核对",
+   "confidence": 0.5
+  },
+  {
+   "id": "e0022",
+   "topic": "兰亭",
+   "source": "n0010",
+   "target": "n0002",
+   "relation": "收藏",
+   "evidence": "太宗得《兰亭》，以武德四年入秦府",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+   "status": "存疑",
+   "confidence": 0.5,
+   "evidence_list": [
+    {
+     "quote": "乃遣問辯才師，歐陽詢就越州求得之，以武德四年入秦府。",
+     "source_title": "刘餗《兰亭记》",
+     "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+     "locator": "「太宗為秦王日」段",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0023",
+   "topic": "兰亭",
+   "source": "n0016",
+   "target": "n0002",
+   "relation": "收藏",
+   "evidence": "刘餗记“乃遣问辩才师”，可推辩才藏帖；未明言所藏即真迹",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+   "status": "存疑",
+   "confidence": 0.4,
+   "evidence_list": [
+    {
+     "quote": "乃遣問辯才師",
+     "source_title": "刘餗《兰亭记》",
+     "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+     "locator": "「太宗為秦王日」段",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0024",
+   "topic": "兰亭",
+   "source": "n0018",
+   "target": "n0004",
+   "relation": "题跋",
+   "evidence": "神龙本引首有乾隆御题“晋唐心印”四字（待核）",
+   "source_url": "https://digicol.dpm.org.cn",
+   "status": "待核对",
+   "confidence": 0.5
+  },
+  {
+   "id": "e0025",
+   "topic": "兰亭",
+   "source": "n0017",
+   "target": "n0005",
+   "relation": "题跋",
+   "evidence": "赵孟頫《兰亭十三跋》所跋为定武系统“独孤本”（待核）",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.5
+  },
+  {
+   "id": "e0026",
+   "topic": "兰亭",
+   "source": "n0015",
+   "target": "n0016",
+   "relation": "交游",
+   "evidence": "萧翼接近辩才以取《兰亭》，事见何延之《兰亭记》，故事性质",
+   "source_url": "https://zh.wikisource.org",
+   "status": "存疑",
+   "confidence": 0.3
+  },
+  {
+   "id": "e0027",
+   "topic": "兰亭",
+   "source": "n0027",
+   "target": "n0026",
+   "relation": "记载",
+   "evidence": "刘餗所记为“欧阳询求得”，与“萧翼赚兰亭”故事不同，二说并存",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+   "status": "存疑",
+   "confidence": 0.3,
+   "evidence_list": [
+    {
+     "quote": "歐陽詢就越州求得之",
+     "source_title": "刘餗《兰亭记》",
+     "source_url": "https://zh.wikisource.org/wiki/%E8%98%AD%E4%BA%AD%E8%A8%98",
+     "locator": "「太宗為秦王日」段",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0101",
+   "topic": "黄州",
+   "source": "n0101",
+   "target": "n0131",
+   "relation": "创作",
+   "evidence": "苏轼贬黄州时作《寒食雨二首》",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%AF%92%E9%A3%9F%E9%9B%A8%E4%BA%8C%E9%A6%96",
+   "status": "待核对",
+   "confidence": 0.9,
+   "evidence_list": [
+    {
+     "quote": "自我來黃州，已過三寒食。",
+     "source_title": "《寒食雨二首》其一",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%AF%92%E9%A3%9F%E9%9B%A8%E4%BA%8C%E9%A6%96",
+     "locator": "其一",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0102",
+   "topic": "黄州",
+   "source": "n0101",
+   "target": "n0132",
+   "relation": "创作",
+   "evidence": "元丰五年七月苏轼作《前赤壁赋》",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+   "status": "待核对",
+   "confidence": 0.9
+  },
+  {
+   "id": "e0103",
+   "topic": "黄州",
+   "source": "n0101",
+   "target": "n0133",
+   "relation": "创作",
+   "evidence": "元丰五年十月苏轼再游赤壁作《后赤壁赋》",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.8
+  },
+  {
+   "id": "e0104",
+   "topic": "黄州",
+   "source": "n0101",
+   "target": "n0134",
+   "relation": "创作",
+   "evidence": "苏轼在黄州作《念奴娇·赤壁怀古》",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%BF%B5%E5%A5%B4%E5%AC%8C%C2%B7%E8%B5%A4%E5%A3%81%E6%87%B7%E5%8F%A4",
+   "status": "待核对",
+   "confidence": 0.9,
+   "evidence_list": [
+    {
+     "quote": "大江東去，浪淘盡，千古風流人物。",
+     "source_title": "《念奴娇·赤壁怀古》",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%BF%B5%E5%A5%B4%E5%AC%8C%C2%B7%E8%B5%A4%E5%A3%81%E6%87%B7%E5%8F%A4",
+     "locator": "上片",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0105",
+   "topic": "黄州",
+   "source": "n0101",
+   "target": "n0135",
+   "relation": "创作",
+   "evidence": "元丰六年苏轼作《记承天寺夜游》",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.7,
+   "evidence_list": [
+    {
+     "quote": "元豐六年十月十二日夜，解衣欲睡，月色入戶，欣然起行。",
+     "source_title": "《记承天寺夜游》",
+     "source_url": "https://zh.wikisource.org",
+     "locator": "首句",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0106",
+   "topic": "黄州",
+   "source": "n0101",
+   "target": "n0136",
+   "relation": "创作",
+   "evidence": "元丰五年三月苏轼作《定风波》",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.8,
+   "evidence_list": [
+    {
+     "quote": "莫聽穿林打葉聲，何妨吟嘯且徐行",
+     "source_title": "《定风波·莫听穿林打叶声》",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%AE%9A%E9%A3%8E%E6%B3%A2%C2%B7%E8%8E%AB%E5%90%AC%E7%A9%BF%E6%9E%97%E6%89%93%E5%8F%B6%E5%A3%B0",
+     "locator": "原文页第 4 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0107",
+   "topic": "黄州",
+   "source": "n0101",
+   "target": "n0137",
+   "relation": "创作",
+   "evidence": "苏轼寓黄州定慧院时作《卜算子》",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e0108",
+   "topic": "黄州",
+   "source": "n0101",
+   "target": "n0138",
+   "relation": "创作",
+   "evidence": "苏轼作《雪堂记》记东坡雪堂",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.5
+  },
+  {
+   "id": "e0109",
+   "topic": "黄州",
+   "source": "n0101",
+   "target": "n0141",
+   "relation": "创作",
+   "evidence": "苏轼书《寒食雨二首》，即《黄州寒食诗帖》",
+   "source_url": "https://digicol.dpm.org.cn",
+   "status": "待核对",
+   "confidence": 0.85
+  },
+  {
+   "id": "e0110",
+   "topic": "黄州",
+   "source": "n0101",
+   "target": "n0142",
+   "relation": "创作",
+   "evidence": "苏轼亲书《前赤壁赋》卷",
+   "source_url": "https://digicol.dpm.org.cn",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e0111",
+   "topic": "黄州",
+   "source": "n0141",
+   "target": "n0131",
+   "relation": "记载",
+   "evidence": "诗帖所书即《寒食雨二首》全文",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%AF%92%E9%A3%9F%E9%9B%A8%E4%BA%8C%E9%A6%96",
+   "status": "待核对",
+   "confidence": 0.85
+  },
+  {
+   "id": "e0112",
+   "topic": "黄州",
+   "source": "n0142",
+   "target": "n0132",
+   "relation": "记载",
+   "evidence": "墨迹所书为《前赤壁赋》正文",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+   "status": "待核对",
+   "confidence": 0.7,
+   "evidence_list": [
+    {
+     "quote": "東坡先生此賦，楚騷之一變；此書，蘭亭之一變也。",
+     "source_title": "文徵明跋（维基文库《前赤壁赋》页）",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+     "locator": "卷后题跋",
+     "quote_type": "著录"
+    }
+   ]
+  },
+  {
+   "id": "e0113",
+   "topic": "黄州",
+   "source": "n0102",
+   "target": "n0141",
+   "relation": "题跋",
+   "evidence": "卷后黄庭坚跋，为寒食帖著名题跋",
+   "source_url": "https://digicol.dpm.org.cn",
+   "status": "待核对",
+   "confidence": 0.7
+  },
+  {
+   "id": "e0114",
+   "topic": "黄州",
+   "source": "n0131",
+   "target": "n0121",
+   "relation": "记载",
+   "evidence": "诗题与内容均指向寒食节，作于元丰五年寒食",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%AF%92%E9%A3%9F%E9%9B%A8%E4%BA%8C%E9%A6%96",
+   "status": "待核对",
+   "confidence": 0.8
+  },
+  {
+   "id": "e0115",
+   "topic": "黄州",
+   "source": "n0132",
+   "target": "n0122",
+   "relation": "记载",
+   "evidence": "赋文自述七月既望泛舟游于赤壁之下",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+   "status": "待核对",
+   "confidence": 0.85
+  },
+  {
+   "id": "e0116",
+   "topic": "黄州",
+   "source": "n0133",
+   "target": "n0122",
+   "relation": "记载",
+   "evidence": "赋文自述十月之望再游赤壁",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.8
+  },
+  {
+   "id": "e0117",
+   "topic": "黄州",
+   "source": "n0134",
+   "target": "n0114",
+   "relation": "记载",
+   "evidence": "词中所怀即黄州赤壁",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%BF%B5%E5%A5%B4%E5%AC%8C%C2%B7%E8%B5%A4%E5%A3%81%E6%87%B7%E5%8F%A4",
+   "status": "存疑",
+   "confidence": 0.45
+  },
+  {
+   "id": "e0118",
+   "topic": "黄州",
+   "source": "n0135",
+   "target": "n0113",
+   "relation": "记载",
+   "evidence": "文中所记夜游地为承天寺",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.7
+  },
+  {
+   "id": "e0119",
+   "topic": "黄州",
+   "source": "n0138",
+   "target": "n0112",
+   "relation": "记载",
+   "evidence": "《雪堂记》记东坡雪堂",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.5
+  },
+  {
+   "id": "e0120",
+   "topic": "黄州",
+   "source": "n0139",
+   "target": "n0111",
+   "relation": "记载",
+   "evidence": "府志为黄州一地之志",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.7
+  },
+  {
+   "id": "e0121",
+   "topic": "黄州",
+   "source": "n0103",
+   "target": "n0101",
+   "relation": "交游",
+   "evidence": "兄弟；乌台诗案后苏辙受牵连",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.7
+  },
+  {
+   "id": "e0122",
+   "topic": "黄州",
+   "source": "n0104",
+   "target": "n0101",
+   "relation": "交游",
+   "evidence": "同谪黄州，夜游承天寺同行",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e0201",
+   "topic": "庐山",
+   "source": "n0203",
+   "target": "n0231",
+   "relation": "创作",
+   "evidence": "李白作《望庐山瀑布》",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E5%BB%AC%E5%B1%B1%E7%80%91%E5%B8%83",
+   "status": "待核对",
+   "confidence": 0.9,
+   "evidence_list": [
+    {
+     "quote": "飛流直下三千尺，疑是銀河落九天。",
+     "source_title": "《望庐山瀑布》",
+     "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E5%BB%AC%E5%B1%B1%E7%80%91%E5%B8%83",
+     "locator": "末二句",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0202",
+   "topic": "庐山",
+   "source": "n0231",
+   "target": "n0223",
+   "relation": "记载",
+   "evidence": "诗写香炉峰瀑布",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E5%BB%AC%E5%B1%B1%E7%80%91%E5%B8%83",
+   "status": "待核对",
+   "confidence": 0.8
+  },
+  {
+   "id": "e0203",
+   "topic": "庐山",
+   "source": "n0205",
+   "target": "n0232",
+   "relation": "创作",
+   "evidence": "苏轼游庐山作《题西林壁》",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%A5%BF%E6%9E%97%E5%A3%81",
+   "status": "待核对",
+   "confidence": 0.9,
+   "evidence_list": [
+    {
+     "quote": "不識廬山真面目，只緣身在此山中。",
+     "source_title": "《题西林壁》",
+     "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%A5%BF%E6%9E%97%E5%A3%81",
+     "locator": "末二句",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0204",
+   "topic": "庐山",
+   "source": "n0232",
+   "target": "n0222",
+   "relation": "记载",
+   "evidence": "诗题即题于西林寺壁",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%A5%BF%E6%9E%97%E5%A3%81",
+   "status": "待核对",
+   "confidence": 0.8
+  },
+  {
+   "id": "e0205",
+   "topic": "庐山",
+   "source": "n0204",
+   "target": "n0233",
+   "relation": "创作",
+   "evidence": "白居易作《庐山草堂记》",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.7,
+   "evidence_list": [
+    {
+     "quote": "匡廬奇秀，甲天下山。",
+     "source_title": "《庐山草堂记》",
+     "source_url": "https://zh.wikisource.org",
+     "locator": "首句",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e0206",
+   "topic": "庐山",
+   "source": "n0233",
+   "target": "n0221",
+   "relation": "记载",
+   "evidence": "文记庐山草堂与山景",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.7
+  },
+  {
+   "id": "e0207",
+   "topic": "庐山",
+   "source": "n0210",
+   "target": "n0235",
+   "relation": "创作",
+   "evidence": "王乔之作《奉和慧远游庐山诗》",
+   "source_url": "https://sou-yun.cn/Query.aspx?type=poem1&id=489012",
+   "status": "待核对",
+   "confidence": 0.7
+  },
+  {
+   "id": "e0208",
+   "topic": "庐山",
+   "source": "n0235",
+   "target": "n0201",
+   "relation": "记载",
+   "evidence": "诗题标明为和慧远之作",
+   "source_url": "https://sou-yun.cn/Query.aspx?type=poem1&id=489012",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e0209",
+   "topic": "庐山",
+   "source": "n0210",
+   "target": "n0201",
+   "relation": "交游",
+   "evidence": "奉和之作，见二人文字往来",
+   "source_url": "https://sou-yun.cn/Query.aspx?type=poem1&id=489012",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e0210",
+   "topic": "庐山",
+   "source": "n0202",
+   "target": "n0201",
+   "relation": "交游",
+   "evidence": "“虎溪三笑”传说系二人交往，属传说性质",
+   "source_url": "https://zh.wikisource.org",
+   "status": "存疑",
+   "confidence": 0.3
+  },
+  {
+   "id": "e0211",
+   "topic": "庐山",
+   "source": "n0208",
+   "target": "n0236",
+   "relation": "创作",
+   "evidence": "朱熹订《白鹿洞书院揭示》",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.7,
+   "evidence_list": [
+    {
+     "quote": "父子有親，君臣有義，夫婦有別，長幼有序，朋友有信。",
+     "source_title": "《白鹿洞书院揭示》",
+     "source_url": "https://zh.wikisource.org",
+     "locator": "五教",
+     "quote_type": "著录"
+    }
+   ]
+  },
+  {
+   "id": "e0212",
+   "topic": "庐山",
+   "source": "n0236",
+   "target": "n0224",
+   "relation": "记载",
+   "evidence": "揭示为白鹿洞书院学规",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.7
+  },
+  {
+   "id": "e0213",
+   "topic": "庐山",
+   "source": "n0206",
+   "target": "n0241",
+   "relation": "创作",
+   "evidence": "沈周作《庐山高图》",
+   "source_url": "https://g2.ltfc.net",
+   "status": "待核对",
+   "confidence": 0.8
+  },
+  {
+   "id": "e0214",
+   "topic": "庐山",
+   "source": "n0241",
+   "target": "n0221",
+   "relation": "记载",
+   "evidence": "画题即庐山",
+   "source_url": "https://g2.ltfc.net",
+   "status": "待核对",
+   "confidence": 0.7
+  },
+  {
+   "id": "e0215",
+   "topic": "庐山",
+   "source": "n0206",
+   "target": "n0207",
+   "relation": "交游",
+   "evidence": "沈周为陈宽门人，作画祝其七十寿",
+   "source_url": "https://g2.ltfc.net",
+   "status": "待核对",
+   "confidence": 0.7
+  },
+  {
+   "id": "e0216",
+   "topic": "庐山",
+   "source": "n0211",
+   "target": "n0234",
+   "relation": "创作",
+   "evidence": "徐湘潭撰《庐山纪游》",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e0217",
+   "topic": "庐山",
+   "source": "n0234",
+   "target": "n0221",
+   "relation": "记载",
+   "evidence": "纪游所记为庐山",
+   "source_url": "https://zh.wikisource.org",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e0218",
+   "topic": "庐山",
+   "source": "n0209",
+   "target": "n0242",
+   "relation": "创作",
+   "evidence": "包世臣书东坡庐山诗轴",
+   "source_url": "https://digicol.dpm.org.cn",
+   "status": "存疑",
+   "confidence": 0.4
+  },
+  {
+   "id": "e0219",
+   "topic": "庐山",
+   "source": "n0242",
+   "target": "n0232",
+   "relation": "记载",
+   "evidence": "轴所书为苏轼咏庐山诗，疑即《题西林壁》，待考",
+   "source_url": "https://digicol.dpm.org.cn",
+   "status": "存疑",
+   "confidence": 0.35
+  }
+ ]
+}

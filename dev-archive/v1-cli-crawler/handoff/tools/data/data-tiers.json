@@ -1,0 +1,905 @@
+{
+ "topics": [
+  {
+   "name": "西湖",
+   "aliases": [
+    "钱塘湖",
+    "西子湖"
+   ],
+   "summary": "白居易、苏轼、林逋题咏之地"
+  },
+  {
+   "name": "岳阳",
+   "aliases": [
+    "巴陵",
+    "岳州"
+   ],
+   "summary": "岳阳楼与洞庭湖"
+  },
+  {
+   "name": "惠州",
+   "aliases": [
+    "鹅城"
+   ],
+   "summary": "苏轼南贬之地"
+  },
+  {
+   "name": "儋州",
+   "aliases": [
+    "儋耳"
+   ],
+   "summary": "苏轼远谪海南之地"
+  },
+  {
+   "name": "金华",
+   "aliases": [
+    "婺州"
+   ],
+   "summary": "李清照晚年寓居"
+  },
+  {
+   "name": "严子陵钓台",
+   "aliases": [
+    "严陵濑",
+    "子陵滩"
+   ],
+   "summary": "富春江畔严光隐处"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n01001",
+   "topic": "西湖",
+   "name": "西湖",
+   "type": "地点",
+   "dynasty": "不详",
+   "source_url": "https://zh.wikisource.org/wiki/%E8%A5%BF%E6%B9%96",
+   "source_title": "《西湖》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "今杭州西湖"
+  },
+  {
+   "id": "n01002",
+   "topic": "西湖",
+   "name": "苏轼",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%B2%E6%B9%96%E4%B8%8A%E5%88%9D%E6%99%B4%E5%BE%8C%E9%9B%A8",
+   "source_title": "《饮湖上初晴后雨》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "两度官杭州"
+  },
+  {
+   "id": "n01003",
+   "topic": "西湖",
+   "name": "白居易",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%8C%A2%E5%A1%98%E6%B9%96%E6%98%A5%E8%A1%8C",
+   "source_title": "《钱塘湖春行》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "刺杭州"
+  },
+  {
+   "id": "n01004",
+   "topic": "西湖",
+   "name": "林逋",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E5%9C%92%E5%B0%8F%E6%A2%85",
+   "source_title": "《山园小梅》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "隐居孤山"
+  },
+  {
+   "id": "n01005",
+   "topic": "西湖",
+   "name": "林升",
+   "type": "人物",
+   "dynasty": "南宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%87%A8%E5%AE%89%E9%82%B8",
+   "source_title": "《题临安邸》",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "题壁诗"
+  },
+  {
+   "id": "n01006",
+   "topic": "西湖",
+   "name": "饮湖上初晴后雨",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%B2%E6%B9%96%E4%B8%8A%E5%88%9D%E6%99%B4%E5%BE%8C%E9%9B%A8",
+   "source_title": "《饮湖上初晴后雨》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": ""
+  },
+  {
+   "id": "n01007",
+   "topic": "西湖",
+   "name": "钱塘湖春行",
+   "type": "文献",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%8C%A2%E5%A1%98%E6%B9%96%E6%98%A5%E8%A1%8C",
+   "source_title": "《钱塘湖春行》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": ""
+  },
+  {
+   "id": "n01008",
+   "topic": "西湖",
+   "name": "题临安邸",
+   "type": "文献",
+   "dynasty": "南宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%87%A8%E5%AE%89%E9%82%B8",
+   "source_title": "《题临安邸》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": ""
+  },
+  {
+   "id": "n01009",
+   "topic": "西湖",
+   "name": "山园小梅",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E5%9C%92%E5%B0%8F%E6%A2%85",
+   "source_title": "《山园小梅》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": ""
+  },
+  {
+   "id": "n01101",
+   "topic": "岳阳",
+   "name": "岳阳楼",
+   "type": "地点",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+   "source_title": "《岳阳楼记》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "今岳阳西门城楼"
+  },
+  {
+   "id": "n01102",
+   "topic": "岳阳",
+   "name": "范仲淹",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+   "source_title": "《岳阳楼记》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "庆历新政"
+  },
+  {
+   "id": "n01103",
+   "topic": "岳阳",
+   "name": "滕子京",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+   "source_title": "《岳阳楼记》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "谪守巴陵，重修岳阳楼"
+  },
+  {
+   "id": "n01104",
+   "topic": "岳阳",
+   "name": "岳阳楼记",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+   "source_title": "《岳阳楼记》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": ""
+  },
+  {
+   "id": "n01105",
+   "topic": "岳阳",
+   "name": "洞庭湖",
+   "type": "地点",
+   "dynasty": "不详",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%B4%9E%E5%BA%AD%E6%B9%96%E8%B4%88%E5%BC%B5%E4%B8%9E%E7%9B%B8",
+   "source_title": "《望洞庭湖赠张丞相》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": ""
+  },
+  {
+   "id": "n01106",
+   "topic": "岳阳",
+   "name": "杜甫",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E7%99%BB%E5%B2%B3%E9%99%BD%E6%A8%93",
+   "source_title": "《登岳阳楼》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "大历三年过岳阳"
+  },
+  {
+   "id": "n01107",
+   "topic": "岳阳",
+   "name": "登岳阳楼",
+   "type": "文献",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E7%99%BB%E5%B2%B3%E9%99%BD%E6%A8%93",
+   "source_title": "《登岳阳楼》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": ""
+  },
+  {
+   "id": "n01108",
+   "topic": "岳阳",
+   "name": "孟浩然",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%B4%9E%E5%BA%AD%E6%B9%96%E8%B4%88%E5%BC%B5%E4%B8%9E%E7%9B%B8",
+   "source_title": "《望洞庭湖赠张丞相》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": ""
+  },
+  {
+   "id": "n01109",
+   "topic": "岳阳",
+   "name": "望洞庭湖赠张丞相",
+   "type": "文献",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%B4%9E%E5%BA%AD%E6%B9%96%E8%B4%88%E5%BC%B5%E4%B8%9E%E7%9B%B8",
+   "source_title": "《望洞庭湖赠张丞相》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": ""
+  },
+  {
+   "id": "n01201",
+   "topic": "惠州",
+   "name": "惠州",
+   "type": "地点",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%9F%E8%8D%94%E6%9E%9D",
+   "source_title": "《食荔枝》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "苏轼贬所"
+  },
+  {
+   "id": "n01202",
+   "topic": "惠州",
+   "name": "苏轼",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%9F%E8%8D%94%E6%9E%9D",
+   "source_title": "《食荔枝》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "绍圣元年贬惠州"
+  },
+  {
+   "id": "n01203",
+   "topic": "惠州",
+   "name": "食荔枝",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%9F%E8%8D%94%E6%9E%9D",
+   "source_title": "《食荔枝》",
+   "status": "待核对",
+   "confidence": 0.85,
+   "note": ""
+  },
+  {
+   "id": "n01204",
+   "topic": "惠州",
+   "name": "王朝云",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%9F%E8%8D%94%E6%9E%9D",
+   "source_title": "《食荔枝》",
+   "status": "存疑",
+   "confidence": 0.4,
+   "note": "随苏轼南迁，卒于惠州（待考）"
+  },
+  {
+   "id": "n01301",
+   "topic": "儋州",
+   "name": "儋州",
+   "type": "地点",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%88%A5%E6%B5%B7%E5%8D%97%E9%BB%8E%E6%B0%91%E8%A1%A8",
+   "source_title": "《别海南黎民表》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "苏轼贬所"
+  },
+  {
+   "id": "n01302",
+   "topic": "儋州",
+   "name": "苏轼",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%88%A5%E6%B5%B7%E5%8D%97%E9%BB%8E%E6%B0%91%E8%A1%A8",
+   "source_title": "《别海南黎民表》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": "绍圣四年贬儋州"
+  },
+  {
+   "id": "n01303",
+   "topic": "儋州",
+   "name": "别海南黎民表",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%88%A5%E6%B5%B7%E5%8D%97%E9%BB%8E%E6%B0%91%E8%A1%A8",
+   "source_title": "《别海南黎民表》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": ""
+  },
+  {
+   "id": "n01401",
+   "topic": "金华",
+   "name": "金华",
+   "type": "地点",
+   "dynasty": "南宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%AD%A6%E9%99%B5%E6%98%A5",
+   "source_title": "《武陵春》",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "婺州"
+  },
+  {
+   "id": "n01402",
+   "topic": "金华",
+   "name": "李清照",
+   "type": "人物",
+   "dynasty": "南宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%AD%A6%E9%99%B5%E6%98%A5",
+   "source_title": "《武陵春》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "绍兴中寓金华"
+  },
+  {
+   "id": "n01403",
+   "topic": "金华",
+   "name": "武陵春",
+   "type": "文献",
+   "dynasty": "南宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%AD%A6%E9%99%B5%E6%98%A5",
+   "source_title": "《武陵春》",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": ""
+  },
+  {
+   "id": "n01501",
+   "topic": "严子陵钓台",
+   "name": "严子陵钓台",
+   "type": "地点",
+   "dynasty": "不详",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%9A%B4%E5%85%88%E7%94%9F%E7%A5%A0%E5%A0%82%E8%A8%98",
+   "source_title": "《严先生祠堂记》",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": "桐庐富春江畔"
+  },
+  {
+   "id": "n01502",
+   "topic": "严子陵钓台",
+   "name": "范仲淹",
+   "type": "人物",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%9A%B4%E5%85%88%E7%94%9F%E7%A5%A0%E5%A0%82%E8%A8%98",
+   "source_title": "《严先生祠堂记》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "知睦州时作"
+  },
+  {
+   "id": "n01503",
+   "topic": "严子陵钓台",
+   "name": "严先生祠堂记",
+   "type": "文献",
+   "dynasty": "北宋",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%9A%B4%E5%85%88%E7%94%9F%E7%A5%A0%E5%A0%82%E8%A8%98",
+   "source_title": "《严先生祠堂记》",
+   "status": "待核对",
+   "confidence": 0.7,
+   "note": ""
+  },
+  {
+   "id": "n01504",
+   "topic": "严子陵钓台",
+   "name": "严光",
+   "type": "人物",
+   "dynasty": "东汉",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%9A%B4%E5%85%88%E7%94%9F%E7%A5%A0%E5%A0%82%E8%A8%98",
+   "source_title": "《严先生祠堂记》",
+   "status": "待核对",
+   "confidence": 0.6,
+   "note": "字子陵"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01001",
+   "topic": "西湖",
+   "source": "n01002",
+   "target": "n01006",
+   "relation": "创作",
+   "evidence": "苏轼两度官杭州，作《饮湖上初晴后雨》",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%B2%E6%B9%96%E4%B8%8A%E5%88%9D%E6%99%B4%E5%BE%8C%E9%9B%A8",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "朝曦迎客豔重岡，",
+     "source_title": "《飲湖上初晴後雨》",
+     "source_url": "https://zh.wikisource.org/wiki/%E9%A3%B2%E6%B9%96%E4%B8%8A%E5%88%9D%E6%99%B4%E5%BE%8C%E9%9B%A8",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01002",
+   "topic": "西湖",
+   "source": "n01006",
+   "target": "n01001",
+   "relation": "记载",
+   "evidence": "诗写西湖晴雨之景",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%B2%E6%B9%96%E4%B8%8A%E5%88%9D%E6%99%B4%E5%BE%8C%E9%9B%A8",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "朝曦迎客豔重岡，",
+     "source_title": "《飲湖上初晴後雨》",
+     "source_url": "https://zh.wikisource.org/wiki/%E9%A3%B2%E6%B9%96%E4%B8%8A%E5%88%9D%E6%99%B4%E5%BE%8C%E9%9B%A8",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01003",
+   "topic": "西湖",
+   "source": "n01003",
+   "target": "n01007",
+   "relation": "创作",
+   "evidence": "白居易刺杭州时作《钱塘湖春行》",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%8C%A2%E5%A1%98%E6%B9%96%E6%98%A5%E8%A1%8C",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "孤山寺北賈亭西，水面初平雲腳低",
+     "source_title": "《錢塘湖春行》",
+     "source_url": "https://zh.wikisource.org/wiki/%E9%8C%A2%E5%A1%98%E6%B9%96%E6%98%A5%E8%A1%8C",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01004",
+   "topic": "西湖",
+   "source": "n01007",
+   "target": "n01001",
+   "relation": "记载",
+   "evidence": "诗写钱塘湖（西湖）春行",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%8C%A2%E5%A1%98%E6%B9%96%E6%98%A5%E8%A1%8C",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "孤山寺北賈亭西，水面初平雲腳低",
+     "source_title": "《錢塘湖春行》",
+     "source_url": "https://zh.wikisource.org/wiki/%E9%8C%A2%E5%A1%98%E6%B9%96%E6%98%A5%E8%A1%8C",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01005",
+   "topic": "西湖",
+   "source": "n01005",
+   "target": "n01008",
+   "relation": "创作",
+   "evidence": "林升题《题临安邸》",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%87%A8%E5%AE%89%E9%82%B8",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "山外青山樓外樓，西湖歌舞幾時休",
+     "source_title": "《題臨安邸》",
+     "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%87%A8%E5%AE%89%E9%82%B8",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01006",
+   "topic": "西湖",
+   "source": "n01008",
+   "target": "n01001",
+   "relation": "记载",
+   "evidence": "诗讽临安（杭州）偏安",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%87%A8%E5%AE%89%E9%82%B8",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "山外青山樓外樓，西湖歌舞幾時休",
+     "source_title": "《題臨安邸》",
+     "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E8%87%A8%E5%AE%89%E9%82%B8",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01007",
+   "topic": "西湖",
+   "source": "n01004",
+   "target": "n01009",
+   "relation": "创作",
+   "evidence": "林逋隐居孤山，作《山园小梅》",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E5%9C%92%E5%B0%8F%E6%A2%85",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e01101",
+   "topic": "岳阳",
+   "source": "n01102",
+   "target": "n01104",
+   "relation": "创作",
+   "evidence": "滕子京重修岳阳楼，嘱范仲淹作记",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "慶曆 四年 春， 滕子京 謫守 巴陵郡",
+     "source_title": "《岳陽樓記》",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01102",
+   "topic": "岳阳",
+   "source": "n01104",
+   "target": "n01101",
+   "relation": "记载",
+   "evidence": "记文写岳阳楼之大观",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "慶曆 四年 春， 滕子京 謫守 巴陵郡",
+     "source_title": "《岳陽樓記》",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01103",
+   "topic": "岳阳",
+   "source": "n01104",
+   "target": "n01105",
+   "relation": "记载",
+   "evidence": "记文写洞庭湖",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "慶曆 四年 春， 滕子京 謫守 巴陵郡",
+     "source_title": "《岳陽樓記》",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01104",
+   "topic": "岳阳",
+   "source": "n01103",
+   "target": "n01101",
+   "relation": "创作",
+   "evidence": "滕子京谪守巴陵，重修岳阳楼",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e01105",
+   "topic": "岳阳",
+   "source": "n01103",
+   "target": "n01102",
+   "relation": "交游",
+   "evidence": "同年进士，滕嘱范作记",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%B2%B3%E9%99%BD%E6%A8%93%E8%A8%98",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e01106",
+   "topic": "岳阳",
+   "source": "n01106",
+   "target": "n01107",
+   "relation": "创作",
+   "evidence": "杜甫大历三年登岳阳楼作诗",
+   "source_url": "https://zh.wikisource.org/wiki/%E7%99%BB%E5%B2%B3%E9%99%BD%E6%A8%93",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "昔聞洞庭水，今上岳陽樓",
+     "source_title": "《登岳陽樓 (杜甫)》",
+     "source_url": "https://zh.wikisource.org/wiki/%E7%99%BB%E5%B2%B3%E9%99%BD%E6%A8%93%20%28%E6%9D%9C%E7%94%AB%29",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01107",
+   "topic": "岳阳",
+   "source": "n01107",
+   "target": "n01105",
+   "relation": "记载",
+   "evidence": "诗写洞庭湖吴楚东南坼",
+   "source_url": "https://zh.wikisource.org/wiki/%E7%99%BB%E5%B2%B3%E9%99%BD%E6%A8%93",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "昔聞洞庭水，今上岳陽樓",
+     "source_title": "《登岳陽樓 (杜甫)》",
+     "source_url": "https://zh.wikisource.org/wiki/%E7%99%BB%E5%B2%B3%E9%99%BD%E6%A8%93%20%28%E6%9D%9C%E7%94%AB%29",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01108",
+   "topic": "岳阳",
+   "source": "n01108",
+   "target": "n01109",
+   "relation": "创作",
+   "evidence": "孟浩然作《望洞庭湖赠张丞相》",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%B4%9E%E5%BA%AD%E6%B9%96%E8%B4%88%E5%BC%B5%E4%B8%9E%E7%9B%B8",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "八月湖水平，涵虛混太清",
+     "source_title": "《望洞庭湖贈張丞相》",
+     "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%B4%9E%E5%BA%AD%E6%B9%96%E8%B4%88%E5%BC%B5%E4%B8%9E%E7%9B%B8",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01109",
+   "topic": "岳阳",
+   "source": "n01109",
+   "target": "n01105",
+   "relation": "记载",
+   "evidence": "诗写洞庭湖",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%B4%9E%E5%BA%AD%E6%B9%96%E8%B4%88%E5%BC%B5%E4%B8%9E%E7%9B%B8",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "八月湖水平，涵虛混太清",
+     "source_title": "《望洞庭湖贈張丞相》",
+     "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%B4%9E%E5%BA%AD%E6%B9%96%E8%B4%88%E5%BC%B5%E4%B8%9E%E7%9B%B8",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01201",
+   "topic": "惠州",
+   "source": "n01202",
+   "target": "n01203",
+   "relation": "创作",
+   "evidence": "苏轼贬惠州时作《食荔枝》",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%9F%E8%8D%94%E6%9E%9D",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e01202",
+   "topic": "惠州",
+   "source": "n01203",
+   "target": "n01201",
+   "relation": "记载",
+   "evidence": "诗写惠州风物",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%9F%E8%8D%94%E6%9E%9D",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e01203",
+   "topic": "惠州",
+   "source": "n01202",
+   "target": "n01204",
+   "relation": "交游",
+   "evidence": "王朝云随侍南迁",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%9F%E8%8D%94%E6%9E%9D",
+   "status": "存疑",
+   "confidence": 0.4
+  },
+  {
+   "id": "e01204",
+   "topic": "惠州",
+   "source": "n01204",
+   "target": "n01201",
+   "relation": "记载",
+   "evidence": "朝云卒于惠州",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%A3%9F%E8%8D%94%E6%9E%9D",
+   "status": "存疑",
+   "confidence": 0.3
+  },
+  {
+   "id": "e01301",
+   "topic": "儋州",
+   "source": "n01302",
+   "target": "n01303",
+   "relation": "创作",
+   "evidence": "苏轼离儋州时作",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%88%A5%E6%B5%B7%E5%8D%97%E9%BB%8E%E6%B0%91%E8%A1%A8",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "我本海南民，寄生西蜀州",
+     "source_title": "《別海南黎民表》",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%88%A5%E6%B5%B7%E5%8D%97%E9%BB%8E%E6%B0%91%E8%A1%A8",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01302",
+   "topic": "儋州",
+   "source": "n01303",
+   "target": "n01301",
+   "relation": "记载",
+   "evidence": "诗涉海南儋州",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%88%A5%E6%B5%B7%E5%8D%97%E9%BB%8E%E6%B0%91%E8%A1%A8",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "我本海南民，寄生西蜀州",
+     "source_title": "《別海南黎民表》",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%88%A5%E6%B5%B7%E5%8D%97%E9%BB%8E%E6%B0%91%E8%A1%A8",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01401",
+   "topic": "金华",
+   "source": "n01402",
+   "target": "n01403",
+   "relation": "创作",
+   "evidence": "李清照寓金华作《武陵春》",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%AD%A6%E9%99%B5%E6%98%A5",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "風住塵香花已盡，日晚，倦梳頭",
+     "source_title": "《武陵春 (李清照)》",
+     "source_url": "https://zh.wikisource.org/wiki/%E6%AD%A6%E9%99%B5%E6%98%A5%20%28%E6%9D%8E%E6%B8%85%E7%85%A7%29",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01402",
+   "topic": "金华",
+   "source": "n01403",
+   "target": "n01401",
+   "relation": "记载",
+   "evidence": "词写双溪",
+   "source_url": "https://zh.wikisource.org/wiki/%E6%AD%A6%E9%99%B5%E6%98%A5",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "風住塵香花已盡，日晚，倦梳頭",
+     "source_title": "《武陵春 (李清照)》",
+     "source_url": "https://zh.wikisource.org/wiki/%E6%AD%A6%E9%99%B5%E6%98%A5%20%28%E6%9D%8E%E6%B8%85%E7%85%A7%29",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01501",
+   "topic": "严子陵钓台",
+   "source": "n01502",
+   "target": "n01503",
+   "relation": "创作",
+   "evidence": "范仲淹知睦州，作《严先生祠堂记》",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%9A%B4%E5%85%88%E7%94%9F%E7%A5%A0%E5%A0%82%E8%A8%98",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "先生，漢光武之故人也",
+     "source_title": "《嚴先生祠堂記》",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%9A%B4%E5%85%88%E7%94%9F%E7%A5%A0%E5%A0%82%E8%A8%98",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01502",
+   "topic": "严子陵钓台",
+   "source": "n01503",
+   "target": "n01501",
+   "relation": "记载",
+   "evidence": "记文写严子陵钓台",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%9A%B4%E5%85%88%E7%94%9F%E7%A5%A0%E5%A0%82%E8%A8%98",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "先生，漢光武之故人也",
+     "source_title": "《嚴先生祠堂記》",
+     "source_url": "https://zh.wikisource.org/wiki/%E5%9A%B4%E5%85%88%E7%94%9F%E7%A5%A0%E5%A0%82%E8%A8%98",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e01503",
+   "topic": "严子陵钓台",
+   "source": "n01502",
+   "target": "n01504",
+   "relation": "交游",
+   "evidence": "范仲淹为严光建祠",
+   "source_url": "https://zh.wikisource.org/wiki/%E5%9A%B4%E5%85%88%E7%94%9F%E7%A5%A0%E5%A0%82%E8%A8%98",
+   "status": "待核对",
+   "confidence": 0.5
+  }
+ ]
+}

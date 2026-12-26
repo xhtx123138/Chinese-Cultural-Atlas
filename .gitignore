@@ -1,0 +1,41 @@
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/venv/
+
+# Node / Frontend
+**/node_modules/
+web/frontend/dist/
+
+# Build & Packaging Artifacts
+**/build/
+**/dist/
+web/backend/server-dist/
+**/*.spec
+**/*.zip
+**/*.exe
+
+# Secrets & Runtime State
+**/.env
+crawler/src/crawler.db*
+crawler/src/settings.json
+crawler/src/media/
+crawler/src/exports/
+web/data/reviews.json
+web/data/corrections.json
+web/data/geo/cache.json
+
+# Media & Source Documents (preserve authorized human cultural imagery)
+web/data/media/**
+!web/data/media/human/
+!web/data/media/human/**
+!web/data/media/authorizations.json
+web/data/source/*.docx
+**/*.docx
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

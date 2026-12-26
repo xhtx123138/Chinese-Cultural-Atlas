@@ -1,0 +1,46 @@
+{
+ "topics": [
+  {
+   "name": "T"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n00001",
+   "topic": "T",
+   "name": "A",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "u",
+   "source_title": "t",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": ""
+  },
+  {
+   "id": "n00002",
+   "topic": "T",
+   "name": "B",
+   "type": "文献",
+   "dynasty": "唐",
+   "source_url": "u",
+   "source_title": "t",
+   "status": "待核对",
+   "confidence": 0.5,
+   "note": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "e00001",
+   "topic": "T",
+   "source": "n00001",
+   "target": "n00002",
+   "relation": "题跋",
+   "evidence": "原依据；复核改判",
+   "source_url": "u",
+   "status": "已核对",
+   "confidence": 0.5
+  }
+ ]
+}

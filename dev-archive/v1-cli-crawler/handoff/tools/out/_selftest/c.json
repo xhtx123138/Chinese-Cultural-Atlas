@@ -1,0 +1,14 @@
+{
+ "candidates": [
+  {
+   "node_id": "n00001",
+   "url": "https://example.org/x",
+   "fields": {
+    "名称": "寒食帖",
+    "年代": "北宋",
+    "尺寸": "34.2cm"
+   }
+  }
+ ],
+ "failed": []
+}

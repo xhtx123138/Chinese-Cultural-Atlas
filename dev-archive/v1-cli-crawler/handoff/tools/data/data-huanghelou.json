@@ -1,0 +1,137 @@
+{
+ "topics": [
+  {
+   "name": "黄鹤楼",
+   "aliases": [
+    "黄鹄楼"
+   ],
+   "summary": "武昌黄鹤楼题咏（不在 400 名录内，临时加入）"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n2001",
+   "topic": "黄鹤楼",
+   "name": "黄鹤楼",
+   "type": "地点",
+   "dynasty": "不详",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93",
+   "source_title": "《黄鹤楼》",
+   "status": "待核对",
+   "confidence": 0.8,
+   "note": "今武汉武昌"
+  },
+  {
+   "id": "n2002",
+   "topic": "黄鹤楼",
+   "name": "崔颢",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93",
+   "source_title": "《黄鹤楼》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": ""
+  },
+  {
+   "id": "n2003",
+   "topic": "黄鹤楼",
+   "name": "李白",
+   "type": "人物",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93%E9%80%81%E5%AD%9F%E6%B5%A9%E7%84%B6%E4%B9%8B%E5%BB%A3%E9%99%B5",
+   "source_title": "《黄鹤楼送孟浩然之广陵》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": ""
+  },
+  {
+   "id": "n2004",
+   "topic": "黄鹤楼",
+   "name": "黄鹤楼（诗）",
+   "type": "文献",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93",
+   "source_title": "《黄鹤楼》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": ""
+  },
+  {
+   "id": "n2005",
+   "topic": "黄鹤楼",
+   "name": "黄鹤楼送孟浩然之广陵",
+   "type": "文献",
+   "dynasty": "唐",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93%E9%80%81%E5%AD%9F%E6%B5%A9%E7%84%B6%E4%B9%8B%E5%BB%A3%E9%99%B5",
+   "source_title": "《黄鹤楼送孟浩然之广陵》",
+   "status": "待核对",
+   "confidence": 0.9,
+   "note": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "e2001",
+   "topic": "黄鹤楼",
+   "source": "n2002",
+   "target": "n2004",
+   "relation": "创作",
+   "evidence": "崔颢作《黄鹤楼》",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e2002",
+   "topic": "黄鹤楼",
+   "source": "n2004",
+   "target": "n2001",
+   "relation": "记载",
+   "evidence": "诗写黄鹤楼",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93",
+   "status": "待核对",
+   "confidence": 0.6
+  },
+  {
+   "id": "e2003",
+   "topic": "黄鹤楼",
+   "source": "n2003",
+   "target": "n2005",
+   "relation": "创作",
+   "evidence": "李白作《黄鹤楼送孟浩然之广陵》",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93%E9%80%81%E5%AD%9F%E6%B5%A9%E7%84%B6%E4%B9%8B%E5%BB%A3%E9%99%B5",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "故人西辭黃鶴樓，",
+     "source_title": "《黃鶴樓送孟浩然之廣陵》",
+     "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93%E9%80%81%E5%AD%9F%E6%B5%A9%E7%84%B6%E4%B9%8B%E5%BB%A3%E9%99%B5",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  },
+  {
+   "id": "e2004",
+   "topic": "黄鹤楼",
+   "source": "n2005",
+   "target": "n2001",
+   "relation": "记载",
+   "evidence": "诗以黄鹤楼起兴",
+   "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93%E9%80%81%E5%AD%9F%E6%B5%A9%E7%84%B6%E4%B9%8B%E5%BB%A3%E9%99%B5",
+   "status": "待核对",
+   "confidence": 0.95,
+   "evidence_list": [
+    {
+     "quote": "故人西辭黃鶴樓，",
+     "source_title": "《黃鶴樓送孟浩然之廣陵》",
+     "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93%E9%80%81%E5%AD%9F%E6%B5%A9%E7%84%B6%E4%B9%8B%E5%BB%A3%E9%99%B5",
+     "locator": "原文页第 1 条候选（人工已确认）",
+     "quote_type": "原文"
+    }
+   ]
+  }
+ ]
+}
